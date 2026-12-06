@@ -210,7 +210,10 @@
 	quest.59E68086A8B99EA7.title: "&c&lパイロマンサー"
 	quest.5B013A3A37D6902B.quest_desc: ["&9古代都市&rのチェストに散らばっている古代の知識の断片を見つけることができます。\n\n&9エコーシャード&rも必要です。1. 断片を組み合わせて&9呪文&rについて学び、2. 実際に&9呪文&rを作成するためです"]
 	quest.5B013A3A37D6902B.title: "古代都市へ"
-	quest.5DE863C3FB6492BE.quest_desc: ["{image:atm:textures/questpics/iron_spells/spells_outfit_cultist.png width:60 height:100 align:center}"]
+	quest.5DE863C3FB6492BE.quest_desc: [
+		"仲間になろう！"
+		"{image:atm:textures/questpics/iron_spells/spells_outfit_cultist.png width:60 height:100 align:center}"
+	]
 	quest.5DE863C3FB6492BE.title: "&4カルティストの装備"
 	quest.5ED368C926E5F32C.quest_desc: ["最後の &3Spell&r のクラスについて言い忘れていました。まあ、これらの &9Spell&r に関する知識はすべて忘れ去られているので、私だけではありません。\n\nその記憶を取り戻すには、静かに記憶の小道を歩む必要があります。それは &9Ancient City&r にあります"]
 	quest.5ED368C926E5F32C.title: "最後のクラス..."

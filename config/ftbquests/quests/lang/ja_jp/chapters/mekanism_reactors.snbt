@@ -100,7 +100,6 @@
 		"{@pagebreak}"
 		"使用の大部分は&cコントローラー&rを通じて行われます。まず、メインメニューを取得します。これは&eホールラウム&rスロット用で、正しく建設されているかを教えてくれます！ \\n\\n次は、熱メニューです。これは&c&l核融合炉&rの&6温度&rがどれだけ熱いかを示します。これは作成される&aエネルギー&rまたは蒸気の量を決定します！そして&4レーザー増幅器&rが照射されることと、冷却されるかどうかによって決定されます。 \\n\\n下部のボタンで&6温度&rや&aエネルギー&rの単位を変更できます！ \\n\\n次のメニューは燃料用です！&c&l核融合炉&r内にどれだけの&c重水素&r、&aトリチウム&r、&5D-T燃料&rがあるかを表示します。注入レート、毎ティック使用される燃料の量も変更できます。 \\n\\n統計メニューは多くの派手な数字を表示します！これらはオタクにとってのみ重要なので、焦点を当てません！"
 		"{@pagebreak}"
-		"（新しいページのプレースホルダーテキスト）"
 		"{image:atm:textures/questpics/mek/mek_fusion1.png width:100 height:100 align:center}"
 		"{image:atm:textures/questpics/mek/mek_fusion2.png width:110 height:90 align:center}"
 		"{image:atm:textures/questpics/mek/mek_fusion3.png width:110 height:100 align:center}"
@@ -161,7 +160,21 @@
 	quest.4F9C8D90ACF563F5.quest_desc: ["&2&lマインクラフト&rのアップデート水生版をありがとう、しかし泳ぐのはまだ非常に遅いです。 \\n\\nでは速度を上げてみませんか！深海歩行のように！ \\n\\n&9静水圧反発装置&7ユニット&rで&9水&r中をより速く歩き、泳ぐことができます。"]
 	quest.4F9C8D90ACF563F5.quest_subtitle: "パンツ"
 	quest.4F9C8D90ACF563F5.title: "&9静水圧反発装置&7ユニット"
-	quest.505799C894C771B2.quest_desc: ["&9&l金属注入器&rや&d&l濃縮チャンバー&rのような&5&lメカニズム&rの一部の&5マシン&rは、ファクトリーのようにアップグレードできず、&8アップグレード&rカードのみを取ることができます。 \\n\\n&6&lATM開発者&rはこれを見て、プレイヤーが50個の&9&l電解分離器&rを作る代わりに1つのマルチブロックを作れるようにしたいと思いました！ \\n\\nしかし、これらのマルチブロックをクラフトするには、以前のマルチブロックが必要です。&c&l自動ヘファエストス鍛冶場&rです。 \\n\\n&aチャプター4&r：&dクリエイティブ&rに独自のクエストがあります。そこでチェックしてください！"]
+	quest.505799C894C771B2.quest_desc: [
+		"&9&l金属注入器&rや&d&l濃縮チャンバー&rのような&5&lメカニズム&rの一部の&5マシン&rは、ファクトリーのようにアップグレードできず、&8アップグレード&rカードのみを取ることができます。 \\n\\n&6&lATM開発者&rはこれを見て、プレイヤーが50個の&9&l電解分離器&rを作る代わりに1つのマルチブロックを作れるようにしたいと思いました！ \\n\\nしかし、これらのマルチブロックをクラフトするには、以前のマルチブロックが必要です。&c&l自動ヘファエストス鍛冶場&rです。 \\n\\n&aチャプター4&r：&dクリエイティブ&rに独自のクエストがあります。そこでチェックしてください！\\n\\nどのマルチブロックも同じ構造を使っており、コントローラーだけが変わります。建築手順は次のページを確認してください！"
+		"{@pagebreak}"
+		"1層目はすべての &cMachine Casing&r が配置されるため最も複雑です。中央に各種 &cMachine Casing&r を配置し、周囲を &9Darkstone Stairs &fと &9Blocks&r、さらに &6Gilded Chiseled Polished Darkstone&r で囲みます。"
+		"{image:atm:textures/questpics/mek/mek_multi_runic1.png width:150 height:100 align:center}"
+		"2層目は1層目の上にさらに &9Darkstone Bricks&r と &9Stairs&r を重ねます。ここからは &9Darkstone Slabs&r と &7Rune Blocks&r も使います！"
+		"{image:atm:textures/questpics/mek/mek_multi_runic2.png width:150 height:100 align:center}"
+		"これ以上ないほどシンプルです！外側の 4 つの &7Rune Blocks&r の上に &9Darkstone Pillars&r を置くだけで完了です！"
+		"{image:atm:textures/questpics/mek/mek_multi_runic3.png width:150 height:100 align:center}"
+		"やっぱりその通り、これ以上簡単になりようがありません。まったく同じくらいシンプルなまま、前の手順を繰り返しましょう。"
+		"{image:atm:textures/questpics/mek/mek_multi_runic4.png width:150 height:100 align:center}"
+		"仕上げに、&9Darkstone Pillars&r の上に &bArcane Crystal Blocks&r を、露出している &7Rune Block&r の上に &8Quantum Injector&r を設置します。"
+		"{image:atm:textures/questpics/mek/mek_multi_runic5.png width:150 height:100 align:center}"
+		"ただし、&5&lマルチブロックマシン&rを稼働させるには各種ハッチ（Hatch）が必要です！1層目の &9Darkstone Bricks&r をハッチに置き換えて追加しましょう。"
+	]
 	quest.505799C894C771B2.title: "アップグレード済み、アップグレード不可能な&5マシン"
 	quest.50B62CF314648881.title: "&c&l化学注入器マルチブロック"
 	quest.50F23B2688D7E699.quest_desc: ["1,000mBの&d反物質&rを&5&l化学結晶化装置&rで処理することで1つの&d反物質ペレット&rを作ることができます。 \\n\\nつまり1,000,000mBの&aポロニウム&rまたは1MmBの&aポロニウム&rが必要です。 \\n\\nそのすべての&aポロニウム&rには5,000,000mBの&8核廃棄物&rと&8核廃棄物&rを作るための&2核分裂燃料&rが必要です。たった5MmBの&2核分裂燃料&r...たったの！ \\n\\nしかしついに、手に入れました！&5&lメカニズム&rの中で最も価値のある&eアイテム&r！&d反物質ペレット&rです。 \\n\\nこれでメカスーツ、&e&lQIO&rのより多くのストレージ、そして&6&lATMスター&rまで作ることができます！"]
