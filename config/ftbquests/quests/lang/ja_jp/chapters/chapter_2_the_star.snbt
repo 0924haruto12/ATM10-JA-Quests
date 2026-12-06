@@ -133,7 +133,7 @@
 	quest.4485C4ABD57874EB.title: "&b&lApplied Energistics"
 	quest.45D10F53CA18B8EE.quest_desc: ["残念ながら &5Lightning&r ルーンはモブドロップから入手できません。代わりに &5Bottle O' Lightning&r でクラフトする必要があります。\n\n&5Bottle O' Lightning&r は、帯電したクリーパーに空瓶を使用することで入手できます。\n\n危険だと分かっています..."]
 	quest.45D10F53CA18B8EE.title: "&5Lightning&r アップグレードオーブ"
-	quest.486B5A605D79EA10.quest_desc: [""]
+	quest.486B5A605D79EA10.quest_desc: ["&cManhattan &aModule&r は複雑なレシピです。&cTNT&r、&dPlutonium Pellets&r、そして &5Heisenberg Compensators&r が必要になります。まあ、材料の 2/3 が複雑と言った方が正確かもしれません。\\n\\n&dPlutonium Pellets&r を作るには、まず &5アメジストの欠片&r を Energizing（エネルギー注入）します。これで &5Fluxite&r ができるので、これを &aウランの粉&r と一緒に &l&5Particle Accelerator&r にかけると &dPlutonium Dust&r が作れます。\\n\\n&dPlutonium Dust&r を Plastic Sheets とインゴットとクラフトすれば &dPellets&r の完成です。\\n\\n&5Heisenberg Compensator&r には 2 通りのレシピがあります。どちらも &c&lAtomic Forge&r で &bAdamant Ingot&r を使って &c刻印（Engrave）&r する必要があります。\\n\\n1つ目は &bUnholy Intelligence&r を使う方法です。これは &2Dubious Container&r を &5Strange Matter&r で満たして作成します。&5Strange Matter&r は、2 つの Extra Chamber を取り付けた &d&lFluid Refinery&r に &c溶岩&r と &3Enderic Compound&r を通すことで入手できます。\\n\\n2つ目は &eSuper AI Chip&r を使う方法です。&2&lMinecraft&r に AI ですって？その通りです。クラフトするには &c&lAtomic Forge&r を使った &c刻印&r のレシピツリーをたどる必要があり、大量の &8Silicon&r が確実にかかります。"]
 	quest.486B5A605D79EA10.title: "&cマンハッタンモジュール"
 	quest.49FDD8666356A3E7.quest_desc: ["&2爆発耐性ケーシング&rまたは256Mポータブルアイテムセルのいずれかまたは両方を使用して&3&l非現実的確率装置&rをクラフトできます。 \\n\\n待って、いずれかまたは両方と言いましたか？ \\n\\nはい、そう言いました！2つの&2爆発耐性ケーシング&rまたは2つの256Mポータブルアイテムセルまたはそれぞれ1つずつ使用できます。"]
 	quest.49FDD8666356A3E7.title: "&2爆発耐性ケーシング&fと256Mポータブルアイテムセルのいずれかまたは両方"
