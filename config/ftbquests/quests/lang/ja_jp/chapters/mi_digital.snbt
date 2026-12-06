@@ -1,0 +1,107 @@
+{
+	quest.00C95A190BE2CBF9.quest_desc: ["&#994ABAスチレン&rを得るには、&#C2C969鉄の粉&rを&#69C9B6エチルベンゼン&rおよび蒸気と反応させる必要があります。&#69C9B6エチルベンゼン&rは&#CDCF95水蒸気分解ナフサ&rを蒸留することで得られます。"]
+	quest.00C95A190BE2CBF9.title: "高度な蒸留"
+	quest.011B8BD02D80DDD4.quest_desc: ["&#6E2D6Eタングステン鉱石&rは世界各地で簡単に見つかります。採掘すると&#A140A1タングステンの原石&rが手に入ります。"]
+	quest.024BD22824C7F53A.quest_desc: ["&#F0C87D水蒸気分解ナフサ&rを蒸留すると&#8FD5E3トルエン&rが得られます。"]
+	quest.09BE81548CD81068.quest_desc: ["ついに&#FFEB6EAllthemodsスター&rに必要な部品まで到達しました！！"]
+	quest.0B60DA8F65E5DF06.quest_desc: ["&#A140A1タングステンの原石&rをいずれかの方法で粉砕すると、&#C452C4タングステンの粉&rが得られます。"]
+	quest.0C229BE9B57269EF.quest_desc: ["&#EBA844カンタルの粉&rは&#816DF7電動高炉&rで精錬する必要があります。"]
+	quest.0CD36928116E868E.quest_desc: ["&#F783F3塩化ビニル&rに&#9683F7鉛の小さな粉&rまたは&#FEA8FFクロムの小さな粉&rを混ぜると、&#F36EF5ポリ塩化ビニル&rが得られます。"]
+	quest.0EA327E405EDFF02.quest_desc: ["&#9C6C35アセチレン&rと&#DEAB6D塩酸&rを混合すると、&#F783F3塩化ビニル&rができます。"]
+	quest.1A83615B7E1D3540.quest_desc: ["燃料を入れた&#45BF56原子炉&rに&9水&rを送り込むと、&#8F49C4重水素&rが得られます。ほかにも入手手段はありますが、&#45BF56原子炉&rを使うのが最速の方法です。"]
+	quest.226187AA3F1B6DB1.quest_desc: ["&#D4C35D砂&r、&8火打石&r、&#8DF0EE窒素&r、&#69C9C7トルエン&rを混合すると、&#D66D40工業用TNT&rが得られます。"]
+	quest.22B8D57337944D9C.quest_desc: ["&#DF9DE0チタン高温インゴット&rを&#5CD1CF真空凍結機&rで冷却すると、使用可能な&#F069F0チタンインゴット&rになります。"]
+	quest.22B8D57337944D9C.title: "&#F069F0チタンインゴット"
+	quest.23DB52ECA259F36D.quest_desc: [
+		"&#45BF56原子炉&rに重水を投入すると、&#EB5266三重水素&rと&#C09EDE重水蒸気&rが生成されます。"
+		""
+		"&#EB5266三重水素&rは高度な部品の製造に使い、&#C09EDE重水蒸気&rは&#DEAB47熱交換器&rを通して&#8C47C9重水&rにリサイクルできます。"
+	]
+	quest.267A357B28228694.quest_desc: ["&#4DB85Eランダムアクセスメモリ&rは、&#5EC7E6化学反応機&rで&#A1A1A1スチレン-ブタジエンゴム&r、&#D15EE6アルゴン&r、&7アンチモンの粉&r、&#5ED2E6アルミニウムの粉&r、&#5D76C2シリコンウエハー&rを使って製造します。"]
+	quest.282A23C3E7561796.quest_desc: [
+		"&#94C0E3並列処理装置&rは、複数の機械の並列稼働をシミュレートできる大型マルチブロックです。最大並列処理数は&#94E3A264&r台分です。"
+		""
+		"このマルチブロックを組むには、まずコントローラーブロックのGUIでシミュレートしたい並列稼働数を指定してください。"
+		""
+		"{image:atm:textures/questpics/modernindustrialization/proc_array_gui.png width:175 height:100 align:center}"
+		""
+		"{@pagebreak}"
+		"機械を使用するには、GUI右側のスロットにシミュレートしたい機械を投入する必要があります。並列処理したい数と同じ台数の機械が必要です。"
+		""
+		"また、&#94C0E3並列処理装置&rには通常のアップグレードもすべて問題なく装着できます。"
+	]
+	quest.2A95F4F998835B43.quest_subtitle: "塊9個 -> インゴット1個"
+	quest.3003598CE8B1FAAA.quest_subtitle: "さらなる技術革新"
+	quest.3003598CE8B1FAAA.title: "さらなる上級部品"
+	quest.31CB278B4BA7B25E.quest_desc: ["&#B5E7F7液体空気&rを遠心分離すると、&#A5CAD9酸素&r、&#78ADC2窒素&r、&#DD91EDアルゴン&rの3種類の物質が得られます。この&#DD91EDアルゴン&rは近い将来使うことになります。"]
+	quest.31CB278B4BA7B25E.quest_subtitle: "理にかなってますね"
+	quest.31CB278B4BA7B25E.title: "空気の遠心分離"
+	quest.352A226915809E1B.quest_desc: ["&#A57DE3梱包機&rを使うことで、&#7DD2E3ステンレス鋼&r、&#B37DE3タングステン&r、&#E37DDBチタンインゴット&rをまとめて新しい&#3946E3耐爆積層インゴット&rにできるようになりました。"]
+	quest.35FDC436DE07635F.quest_desc: ["&#DB62DE爆縮圧縮機&rは爆発物の力を利用して資源を結合します。これを使えば、&#8762DE耐爆合金インゴット&rをはじめとする多くの有用な資源を、より高効率で作成できます。"]
+	quest.3601DD545E1D11B4.quest_desc: [
+		"&#DD91EDアルゴン&rを&#83729Eシリコンの粉&rおよび&#AAA0BAイリジウムの小さな粉&rと反応させると、&#919191単結晶シリコン&rが得られます。"
+		""
+		"&#AAA0BAイリジウム&rはオーバーワールドで鉱石として見つかります。"
+	]
+	quest.36D35C35BBC0A555.quest_subtitle: "最も高効率な燃料"
+	quest.386ABEB4249D157D.quest_desc: ["1個の&#919191単結晶シリコン&rを切断すると、32枚の&#8FA4B5シリコンウエハー&rになります。"]
+	quest.3891F8D4201E6BFD.quest_desc: [
+		"&#EBA844カンタルインゴット&rを細線に加工し、それをケーブルに成形することで、最終的に&#EBA844カンタルコイル&rを作成できます。"
+		""
+		"&#EBA844カンタルコイル&rを使うことで、&#816DF7電動高炉&rをはるかに高い&#F76D6D温度&rで稼働させられるようになり、より多くのレシピが解放されます。"
+		""
+		"&#816DF7電動高炉&rのGUI上でコイルのティアを切り替えるのを忘れないでください。"
+		""
+		"{image:atm:textures/questpics/modernindustrialization/switch_to_kanthal.png width:150 height:75 align:center}"
+	]
+	quest.39A0BA6E2A72A681.quest_desc: ["&#99F0F0ステンレス鋼&r、&#ADDBDBアルミニウム&r、&#E9A8F7クロムの粉&rを混合すると、&#EBA844カンタルの粉&rができます。"]
+	quest.3A0C8BCE197A448B.quest_desc: ["&#827AFFスチレン-ブタジエン&rに&#9683F7鉛の小さな粉&rまたは&#FEA8FFクロムの小さな粉&rを混ぜると、&#A1A1A1スチレン-ブタジエンゴム&rが得られます。"]
+	quest.3ACC27B786CDCF22.quest_desc: ["&#3ABEC7電動圧縮機&rを使うと、&#CE5ADBタングステンの小さな粉&rを&#AF22BFタングステン塊&rにまとめることができます。"]
+	quest.3B1CDC2DD05CAE80.quest_desc: ["&#F36EF5ポリ塩化ビニル&rに&#6EBAF5プラチナの板&r、&#C4C362カドミウム電池&r、&#F7BB57なまし銅ケーブル&r、&#57BFF7デジタル回路基板&rを組み合わせると、&#EBE56E演算処理装置基板&rができます。"]
+	quest.3CB05026BC4C5577.quest_desc: ["現時点では、&#3946E3耐爆積層インゴット&rを&#6F93C7電動圧縮機&rにかけることで、かなり非効率ではありますが&#986FC7耐爆合金の板&rを作ることができます。"]
+	quest.3FE2A649F07DF28D.quest_subtitle: "Extreme Reactors のブルトニウムを粉砕するとプルトニウムの粉を入手できます"
+	quest.3FE489E6B1FAC24B.quest_subtitle: "使用済燃料棒のリサイクル"
+	quest.3FE489E6B1FAC24B.title: "プルトニウムの入手"
+	quest.40F2EDB9384CE782.quest_desc: ["&#DBE37F水蒸気分解軽油&rを蒸留すると、生成物として&#9C6C35アセチレン&rが得られます。"]
+	quest.4A06CCE1FE0F333C.quest_desc: ["&#74C3DB吸気口&rを&#46CAF2真空凍結機&rに入れると、&#B5E7F7液体空気&rが得られます。"]
+	quest.4A618CA66AD6223D.quest_subtitle: "さらに大きな電力入力"
+	quest.4F870252E9FB1A41.quest_desc: ["原子炉は燃料棒で稼働させることができます。これらはクラフトできる中で最も基本的な燃料棒です。"]
+	quest.50F97171D25CD2EE.quest_desc: ["&#6EDDFF高度上級アップグレード&rは、1個あたり最大電力容量を&#FFEB6E512EU/t&r増加させます。"]
+	quest.56A4F5D301BC1E93.quest_desc: ["&#6EDDFFターボアップグレード&rは、1個あたり最大電力容量を&#FFEB6E64EU/t&r増加させます。"]
+	quest.58F7C11C241DD7A4.quest_desc: [
+		"&#6AADD9蒸留塔&rは&#A3D2F0蒸留機&rの上位互換です。最大の利点は、1つの入力から複数の生成物を同時に取り出せることです。"
+		""
+		"この構造を建てるには、&#6AADD9蒸留塔&rブロックのGUIを開いて高さを選択する必要があります。必要な高さは欲しい出力の数によって決まります。&#76759E原油&rを処理するには高さ3ブロックが必要です。"
+	]
+	quest.58F7C11C241DD7A4.quest_subtitle: "効率が重要"
+	quest.5A4406F89DB802F0.quest_desc: ["&#BB95CFスチレン&rと&#D46C85ブタジエン&rを反応させると、&#827AFFスチレン-ブタジエン&rが生成されます。"]
+	quest.5B45AB96953FA61C.title: "デジタル時代"
+	quest.633D6361DA680C75.quest_desc: ["&#E6ED98軽油&rを蒸気と混合すると、&#DBE37F水蒸気分解軽油&rが得られます。"]
+	quest.66E78F599CD50579.quest_desc: [
+		"&#49C472原子炉&rを使うと、より上位の資源を生産できるようになります。これを利用して&#8F49C4重水素&rと&#EB5266三重水素&rを生成します。"
+		""
+		"この必要素材リストは「ラージ（Large）」サイズの原子炉を建造するためのものです。これより小さいサイズは速度と効率が悪いためおすすめしません。"
+		"{@pagebreak}"
+		"効率的な原子炉を組むための詳細は非常に複雑でここには書ききれませんが、可能な限り最適な設計図を以下に用意しました。"
+		""
+		"こちらは&#8F49C4重水素&rを生産するための&#49C472ラージ原子炉&rの設計例です。"
+		"{image:atm:textures/questpics/modernindustrialization/large_reactor.png width:100 height:100 align:center}"
+		""
+		"こちらは&#EB5266三重水素&rを生産するための&#49C472エクストリームサイズ原子炉&rの設計例です。"
+		""
+		"{image:atm:textures/questpics/modernindustrialization/largest_reactor.png width:100 height:100 align:center}"
+	]
+	quest.66E78F599CD50579.quest_subtitle: "爆発はしません"
+	quest.672B69448F1D458B.quest_desc: ["&#FAAD28熱交換器&rは、&#4D7DFFExtreme Reactors&rのタービン愛好家にとってまさに天国のような存在です。この機械は驚くほど大量の蒸気を生成できます。"]
+	quest.672B69448F1D458B.quest_subtitle: "蒸気がドバドバ"
+	quest.6A9AE3514B5151C9.quest_desc: ["&#CFB951カンタルコイル&rを使うことで、&#C356C4チタンの原石&rを&#DF9DE0チタン高温インゴット&rへと加工できるようになります。この工程には&#D49B70マンガン硫酸溶液&rが必要です。"]
+	quest.6B5AC7E33ACF24FB.quest_desc: ["これらのクエストは &6AllTheModsスタッフ&r または &2コミュニティ寄与者&r によって AllTheMods モッドパック内での使用目的のために作成されました。\\n\\nすべての &6AllTheMods&r パックは &eAll Rights Reserved&r（著作権留保）ライセンス下のため、&6AllTheModsチーム&r により公式に配布されていない公開パッケージにおいて、明示的な許可なく本クエストを使用することは禁止されています。\\n\\nこのクエストは意図的に非表示になっています。表示されている場合は編集モードになっています。"]
+	quest.6F183B06683D1213.quest_desc: ["&#EBA844カンタル高温インゴット&rは&#6DC0F7真空凍結機&rで冷却できます。"]
+	quest.6F3974CAAA555FD0.quest_subtitle: "このRAMを管理しよう"
+	quest.75619C7174C6703C.quest_desc: ["ウランの粉を遠心分離するとウランの同位体が得られ、それらをさらに加工することでより高性能な燃料棒を作ることができます。"]
+	quest.75619C7174C6703C.title: "ウランの粉の遠心分離"
+	quest.78EC7D19BE24FE06.quest_subtitle: "これは爆発しません"
+	quest.7AF6C95816E82861.quest_desc: ["&#8F49C4重水素&rと&#AABBFA酸素&rを&#5B75D4化学反応&rさせると&#9C51DB重水&rが得られます。これは再び&#45BF56原子炉&rに投入して再利用できます。"]
+	quest.7C73740F1B515F2C.quest_desc: ["&#C452C4タングステンの粉&rは、加工するためにさらに細かい「小さな粉」へと分ける必要があります。"]
+	task.08F68CC089765088.title: "迂回テクニック"
+}

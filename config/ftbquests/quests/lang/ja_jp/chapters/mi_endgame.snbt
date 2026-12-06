@@ -1,0 +1,14 @@
+{
+	quest.0AE83A6CC21F96D4.quest_desc: ["&#3127F5特異点&rを電気分解すると&#DA27F5UUマター&rを生成できます。この工程では、&#3127F5特異点&rは消費&n&aされません&r。"]
+	quest.1E22A0D5F4B2EB0D.quest_subtitle: "ヘリウムでアルゴンを凍結"
+	quest.27826D74ADC73556.quest_desc: ["&#ED8C61銅の粉&rを&#90F0E7酸素&rとともに&#E3CE54カンタル級電動高炉&rで精錬すると、&#E87848なまし銅高温インゴット&rになります。これを&#4CBBD9真空凍結機&rで冷却すれば&#E87848なまし銅インゴット&rが得られ、さらに粉砕することで&#E87848なまし銅の粉&rにできます。"]
+	quest.31C7F8FEF384F172.quest_desc: ["これらのクエストは &6AllTheModsスタッフ&r または &2コミュニティ寄与者&r によって AllTheMods モッドパック内での使用目的のために作成されました。\\n\\nすべての &6AllTheMods&r パックは &eAll Rights Reserved&r（著作権留保）ライセンス下のため、&6AllTheModsチーム&r により公式に配布されていない公開パッケージにおいて、明示的な許可なく本クエストを使用することは禁止されています。\\n\\nこのクエストは意図的に非表示になっています。表示されている場合は編集モードになっています。"]
+	quest.3AB0822F02350DA3.quest_subtitle: "無限のダメージ"
+	quest.3B99290BE63F2968.quest_subtitle: "炭素の粉を圧縮"
+	quest.4F780343E3FFA43E.quest_subtitle: "これが最終到達点"
+	quest.53C167AF34694F8F.quest_desc: ["&#40B36Aイットリウム&r、&#DBA146なまし銅&r、&#33CC3Aネオジム&r、&#D6D290イリジウム&rの各粉を混合すると&#5EDEE0超電導体の粉&rができます。これを&#E3CE54カンタル級電動高炉&rで精錬したあと、&#4CBBD9真空凍結機&rで冷却しましょう。"]
+	quest.53C167AF34694F8F.quest_subtitle: "まさに超電導"
+	quest.54C852CA6E056589.quest_subtitle: "原子力電池"
+	quest.732DA855AFF62907.quest_desc: ["&8石炭&rを遠心分離すると、&7炭素の粉&rが作れます。"]
+	task.121A74E938A0320C.title: "UUマター"
+}

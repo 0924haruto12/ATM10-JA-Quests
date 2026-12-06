@@ -1,0 +1,429 @@
+{
+	quest.00453FF528AA0B1C.quest_desc: ["ローンスター スケルトンは、どこでもスポーンする敵対的なモブです。\n\n10ハートを持ち、剣を投げて攻撃してきます。\n\n倒すと骨、Swamp Silver の欠片、壊れた剣、そしてアンデッドモブ用の Corail で追加されたドロップを落とすことがあります"]
+	quest.00453FF528AA0B1C.title: "ローンスター スケルトン"
+	quest.00FDBA93722ACECE.title: "&4アマラ琥珀のクワ"
+	quest.011FCC180FF3BD83.title: "&9瘴紫石の剣"
+	quest.01F322AEFCC6109E.quest_desc: ["Tangled Skulls は... まあ Tangled Skulls からドロップします。\n\nウィザーが投げるウィザーヘッドのように、投射物として使用できます。\n\nただし、使用すると消費されます"]
+	quest.02414CBEF2CD5A9D.title: "&7深銀の剣"
+	quest.028472D7F51D439A.title: "&a流璃の大鎌"
+	quest.02B574B09AB45D09.quest_desc: [
+		"Freeze は Blaze と同じように動作し、上空に飛び上がってあなたに弾を撃ってきます。\n\nただし Freeze は1つの弾しか投げず、温めるのではなく冷やしてきます。\n\n16ハートを持っており、倒すと Frozen Tube をドロップします"
+		"{image:atm:textures/questpics/eternal/starlight_freeze.png width:150 height:100 align:center}"
+	]
+	quest.02B574B09AB45D09.title: "Freeze"
+	quest.0342248394E40B6A.quest_desc: ["これらのクエストは &6AllTheModsスタッフ &rまたは &2コミュニティ寄与者 &rによって AllTheModsモッドパック 内での使用目的のために作成されました。\n\nすべての&6AllTheMods&rパックは &eAll Rights Reserved &r（著作権留保）ライセンス下のため、これらのクエストは &6AllTheModsチーム &rにより公式に配布されていない公開パッケージにおいて、明示的な許可なく本クエストを使用することは禁止されています。\n\nこのクエストは意図的に非表示になっています。クエストが見えている場合は編集モードになっています。"]
+	quest.03B40AB768FC0161.quest_desc: [
+		"シマー川は友好的な川です。あなたを殺そうとはしません。\n\n時々、海同士を繋ぎ、森を通り抜けます。\n\n明らかに水がありますが、その水の中には多くの良いものがあります！"
+		"{image:atm:textures/questpics/eternal/starlight_river.png width:200 height:100 align:center}"
+	]
+	quest.03B40AB768FC0161.title: "シマー川"
+	quest.0576C32B0FB360B0.quest_desc: [
+		"Lunar Monstrosity （月光の怪物） は 200 Hearts を持ち、火を使用しない限り各ヒットで1ダメージしか与えることができません。\n\nGround Spikes、Projectiles、Exploding Tangled Heads など、いくつかの攻撃を持っています！\n\n倒すと、矢、インゴット、Tangled Skulls、Tenacious Petals、Trapped Souls、そしてレアな武器を手に入れるチャンスがあります！"
+		"{image:atm:textures/questpics/eternal/starlight_lunar.png width:100 height:125 align:center}"
+	]
+	quest.0576C32B0FB360B0.title: "Lunar Monstrosity （月光の怪物）"
+	quest.061C4A9E439CE09B.title: "&9瘴紫石のシャベル"
+	quest.0688CE330DAF8714.title: "&c星火のクワ"
+	quest.06D3EC025557855F.title: "&7深銀の斧"
+	quest.0720474D384F4774.quest_desc: ["&eマリモールド&rは水中で育つキノコです。\\n\\n大きいものと小さいものの両方を見つけることができます。\\n\\nブロックの見た目は、&6ハチミツ&rと&eシュルームライト&rを混ぜたような感じです。"]
+	quest.0720474D384F4774.title: "&eマリモールド"
+	quest.0854589F28AAA8D0.title: "&d星明りのダイヤモンドのクワ"
+	quest.09981C89C585002E.title: "&b永凍石のヘルメット"
+	quest.09C3C0F0278C842F.title: "&4アマラ琥珀のチェストプレート"
+	quest.0BB8D556305EB307.quest_desc: [
+		"Ether River は見ればすぐにわかります。\n\nとても明るく、マップでは赤く表示されるかもしれませんが、それはバグなので無視してください"
+		"{image:atm:textures/questpics/eternal/starlight_ether.png width:200 height:100 align:center}"
+	]
+	quest.0BB8D556305EB307.title: "Ether River"
+	quest.0C096EE635645E43.quest_desc: ["Crystal Crossbow は Mechanical Crossbow と同じように作られますが、棒の代わりに Crystal を使用します。\n\n矢を発射し、通常のクロスボウと同じダメージを与えますが、Crystal Infection を付与します。Crystal Infection は、対象に出現する Crystal によって1秒ごとに1ダメージを与えます！そう、これは致命的です"]
+	quest.0C096EE635645E43.title: "&dクリスタルの&bクロスボウ"
+	quest.0CFAAF6F13EB6C2C.title: "&c星火のハンマー"
+	quest.0D1C143B2C788204.quest_desc: ["&5シーカー&rは&9&lStarlight&rのどこにでもスポーンする敵対モブです。\\n\\n体力が&4ハート&r12.5個分あり、空を飛び回ります。\\n\\n近づいてきて舌を飛ばして攻撃してきます。\\n\\n&5シーカー&rは&5シーキングアイ&rを集めるのにもぴったりです！"]
+	quest.0D1C143B2C788204.title: "&5シーカー"
+	quest.0D427BD581ADC3A6.title: "&a流璃のツルハシ"
+	quest.0E1C2DA415D5742D.title: "&b永凍石の剣"
+	quest.0F0D41F29386333A.quest_desc: ["Scarlet Trees はサイズと形が様々で、時には倒れていることもあります！\n\nしかし、すべてピンクの葉を持っています！地面にあるものも含めて"]
+	quest.0F0D41F29386333A.title: "&dスカーレットの木"
+	quest.0F4783FA019C4567.quest_desc: ["Amaraber は Torreya の原木を剥ぐことで稀に見つかります。\n\n防具やツールを作るためのインゴットにクラフトしたり、再生効果を与えるキャンプファイアなどの他のレシピに使用することができます！"]
+	quest.0F4783FA019C4567.title: "&4アマラ琥珀"
+	quest.0F812AE4F247FF1C.title: "&b永凍石のチェストプレート"
+	quest.0F8955B74DBDF5F9.title: "&c星火の大鎌"
+	quest.0FE15701F2EDC3E9.quest_desc: ["&5エーテルセントブロック&rの上に&5ルナリスサボテンの実&rを積むことで、&5エーテルセントゴーレム&rを作ることができます！\\n\\nこの頼もしい相棒の役割はただ1つ、&5流星雨&rから&5クリーテオ&rがスポーンするのを防ぐことです。\\n\\n&5流星雨&rが発生すると、スポーンするよりも前に撃ち落としてくれます！"]
+	quest.0FE15701F2EDC3E9.title: "&5エーテルセントゴーレム"
+	quest.10AB188AC6FB24D3.quest_desc: [
+		"Starlight Golem は220のハートと2つのモードを持っています。\n\n1つ目は攻撃モードで、このモードではダメージを与えることができず、攻撃が終わるのを待ってから攻撃する必要があります。火の玉、グラウンドパウンド、または破壊的なレーザービームで攻撃してきます！\n\n2つ目は充電モードです。このモードでは Energy Block からパワーを得始め、ダメージを与えるにはこれらをオフにする必要があります。\n\n倒すと、たくさんのインゴットや矢、Golem Steel、Forge 防具トリム、そして運が良ければ Energy Sword もドロップします！"
+		"{image:atm:textures/questpics/eternal/starlight_golem.png width:150 height:100 align:center}"
+	]
+	quest.10AB188AC6FB24D3.title: "Starlight Golem"
+	quest.10D78DC368E16987.title: "&a流璃の斧"
+	quest.11783E5EF07481C3.title: "&a流璃の弓"
+	quest.127D085D6C9DB690.quest_desc: ["硝石は地下のどこでも見つかりますが、暖かい海岸バイオームで特に一般的です。\n\n採掘には石のツルハシが必要で、採掘すると硝石の粉が数個手に入ります。幸運のエンチャントが効きます！\n\n硝石の粉は他の硝石の代用として使用できます"]
+	quest.127D085D6C9DB690.title: "&e硝石の粉"
+	quest.144ECED643031A9A.quest_desc: ["輝くキノコは Scarlet Forests で見つかる巨大なキノコ植物です！\n\n茶色や赤のキノコと同じように機能しますが、これらはより明るく光ります！\n\n（茶色や赤のキノコも実は光源レベル1を発しているのをご存知でしたか？）"]
+	quest.15195F456D8AD4C8.quest_desc: ["エーテルが水に触れるとチオクォーツが形成されます。これはランダム生成で自然に起こるか、起こらせることができます！ \\n\\nしかし、これらはシャードを得る方法ではありません。それらは芽生えのチオクォーツからです！"]
+	quest.15195F456D8AD4C8.title: "&aチオクォーツ"
+	quest.1533D98B3B2A758E.quest_desc: ["Shattered Sword は Lonestar Skeleton からドロップするか、ドロップした Blade を使ってクラフトできます。\n\nShattered Sword は剣というよりもトライデントのように使用します。攻撃する代わりに投げます。その後、忠誠付きトライデントのように右クリックで刃を呼び戻し、必要に応じて再度右クリックでリロードできます"]
+	quest.1533D98B3B2A758E.title: "&7破砕の剣"
+	quest.17A8E4151DE37015.quest_desc: ["&c星火&rのツールや武器を作るには、まず強化元となる&6熱泉石&rのツールと、&c鍛冶型&rが必要です。\\n\\n&c星火強化の鍛冶型&rは、ボス構造物である&9呪われた庭園（Cursed Garden）&rと&bゴーレムの鍛造場（Golem Forge）&rで見つかります。"]
+	quest.17A8E4151DE37015.title: "&c星火強化の鍛冶型"
+	quest.17D82EEA20D02EC8.quest_desc: [
+		"海底には Dusted Gravel が敷き詰められています"
+		""
+		"これは通常の砂利の代わりに使用でき、まれに Dusted Shards をドロップすることがあり、それは他のブロックを作ることができます！"
+	]
+	quest.17D82EEA20D02EC8.title: "&5塵の砂利"
+	quest.17EC65B33AC5F0B4.quest_desc: [
+		"Thirst Walker は Crystallized Deserts の表面にスポーンする中立的なモブです"
+		""
+		"攻撃されると、あなたを攻撃し空腹効果を与えます"
+		""
+		"20のハートを持ち、倒すと Tooth of Hunger をドロップすることがあります"
+		"{image:atm:textures/questpics/eternal/starlight_thirst.png width:100 height:125 align:center}"
+	]
+	quest.17EC65B33AC5F0B4.title: "Thirst Walker"
+	quest.1815A439BA9879B7.quest_desc: [
+		"Warm Shore は単調なバイオームで、主に Starlit Sea と陸地を繋ぐためのものです"
+		""
+		"Twilight Sand があり、その下には石があります。また、ここでは通常より多くの硝石が見つかりました"
+		"{image:atm:textures/questpics/eternal/starlight_shore.png width:200 height:100 align:center}"
+	]
+	quest.1815A439BA9879B7.title: "Warm Shore"
+	quest.18AA0B2E9C3B912A.quest_desc: ["&9カタツムリ&rです。\\n\\n殻と肉をドロップします。"]
+	quest.18AA0B2E9C3B912A.title: "&9カゲツムリ"
+	quest.19B8871B701F11F4.title: "&d星明りのダイヤモンドのツルハシ"
+	quest.19F7BAD1150A2107.quest_desc: ["&c星火&rです！\\n\\nいえ、『ティーン・タイタンズ』や『ティーン・タイタンズGO!』のスターファイヤーではありません。こちらはツールや武器の素材として使えるアイテムです。あるいは……"]
+	quest.19F7BAD1150A2107.title: "&c星火"
+	quest.1A95BFE57029F9C4.quest_desc: ["タフゴーレムが実装されなくてがっかりしましたか？そんなあなたもご安心を、私たちには&7グリムストーンゴーレム&rがいます！\\n\\n働きはまったく同じで、その場に立ってブロックやアイテムを持っていてくれます。\\n\\n&7グリムストーンレンガ&rの上に&5ルナリスサボテンの実&rを置くだけで召喚できます。"]
+	quest.1A95BFE57029F9C4.title: "&7グリムストーンゴーレム"
+	quest.1AAFC306507DFCF8.title: "&b永凍石の大鎌"
+	quest.1AB17923F87AE264.quest_desc: [
+		"イエティは寒冷地を探検する者すべてに恐怖を与える名前です！極寒の地に住む忌まわしい毛むくじゃらの生き物で、そこに冒険する者は何でも食べてしまいます！\n\nでもこのイエティは違います。このイエティたちはかわいくて友好的です！あなたを食べるよりも転がって遊ぶのが好きです。\n\n実際、反撃もせず体力はたった10ハートしかありません。\n\n倒すと毛皮と糸を落とし、毛皮は羊毛の代わりとして使えます"
+		"{image:atm:textures/questpics/eternal/starlight_yeti.png width:100 height:100 align:center}"
+	]
+	quest.1AB17923F87AE264.title: "イエティ"
+	quest.1AFCA421A6A50DA4.quest_desc: ["&a流璃強化の鍛冶型&rも同じく、ボス構造物の&9呪われた庭園（Cursed Garden）&rと&bゴーレムの鍛造場（Golem Forge）&rで生成されます。\\n\\n&b永凍石&f装備に&a流璃&fと&a鍛冶型&fを適用することで、&a流璃の武器&rを作ることができます。"]
+	quest.1AFCA421A6A50DA4.title: "&a流璃強化の鍛冶型"
+	quest.1BE8F864AB9147C0.quest_desc: ["Atalphaite Ore は Starlight の地下のどこでも採掘できます。\n\n道具や防具は作れませんが、様々な種類のライトを作ることができます！"]
+	quest.1C863B4BC6EAD1CD.title: "&9瘴紫石の鎌"
+	quest.1E7B5CDF0D5F833F.title: "&7深銀のツルハシ"
+	quest.1EA98CFE85035939.title: "&5エーテルセントのボトムス"
+	quest.1ECD4331DDFBBB52.quest_desc: ["Torreya の木は高さ約40ブロックの巨大な紫/ピンク色の木です。\n\nその葉はあらゆる方向に広がり、Torreya のツタがそこから垂れ下がっています"]
+	quest.1ECD4331DDFBBB52.title: "&cカヤの木"
+	quest.20D705C99BD11F18.title: "&c星火の斧"
+	quest.252AD9C886DE45C8.quest_desc: [
+		"Twilight Gaze は The Abyss に生息する中立的な魚です。\n\n1匹を攻撃すると、オオカミやゾンビピグリンのように全員があなたを攻撃します。The Abyss から遠く離れすぎると、追跡を止めて深淵に戻ります。\n\n死亡時にアイテムをドロップしないので、攻撃しない方がいいかもしれません..."
+		"{image:atm:textures/questpics/eternal/starlight_gaze.png width:150 height:100 align:center}"
+	]
+	quest.252AD9C886DE45C8.title: "Twilight Gaze"
+	quest.2583E4890619044E.title: "&6熱泉石の剣"
+	quest.25B45E8FBC9705B3.title: "&d星明りのダイヤモンドの斧"
+	quest.25E782DB4309A1B8.quest_desc: ["オーロラディアの角は、オーロラディアが死亡時にドロップします。\n\n剣または鍬として使用できます"]
+	quest.25E782DB4309A1B8.title: "&3オーロラジカの枝角"
+	quest.271A112ABDD923A6.quest_desc: ["通常のマングローブと同じですが、こちらは見た目が良いです"]
+	quest.271A112ABDD923A6.title: "&9バンインの木"
+	quest.27D8E62556F7CE8D.title: "&6熱泉石のクワ"
+	quest.282AEEC832FFC8D7.title: "&4アマラ琥珀の斧"
+	quest.2872C4229702B077.title: "&b永凍石のツルハシ"
+	quest.29283BF1B6ED3634.quest_desc: ["Mechanical Crossbowは通常のクロスボウと同じように作られますが、Golem Steelを使用します。\n\n通常のクロスボウと同じように機能しますが、はるかに強力です！そしてエンチャントしてさらに強化することができます！"]
+	quest.29283BF1B6ED3634.title: "&7機械仕掛けの&3クロスボウ"
+	quest.298963543B99734E.quest_desc: [
+		"Starlit Seas は独自のサンゴを生成します！"
+		""
+		"シルクタッチを忘れて採掘しないように気をつけてください..."
+	]
+	quest.298963543B99734E.title: "サンゴブロック"
+	quest.29A1E1FF02BD9219.quest_desc: [
+		"海のように青い森"
+		""
+		"Starlight Forest は Starlight で最も一般的なバイオームです"
+		""
+		"数十本の Lunar Trees が一面を覆い、その下には多くの平和的なモブと敵対的なモブが生息しています"
+		"{image:atm:textures/questpics/eternal/starlight_forest.png width:200 height:100 align:center}"
+	]
+	quest.29A1E1FF02BD9219.title: "Starlight Forest"
+	quest.29EC143D7E0347DE.quest_desc: [
+		"Dagger of Hunger は Teeth of Hunger で作られます。Tooths とは言いません"
+		""
+		"このダガーには Hunger 値があります。モブを攻撃すると上昇し、使用していないと減少します。100% に達すると強化効果を得られますが、0% になるとあなたを殺し始めます"
+		""
+		"モブ（またはプレイヤー）を攻撃すると、空腹効果も付与します"
+		""
+		"私も空腹時には怒りっぽくなるので、気持ちは分かります"
+	]
+	quest.29EC143D7E0347DE.title: "&8飢餓の短剣"
+	quest.2A14A47E40A97329.title: "&a錬金術師のマスク"
+	quest.2D457E53BB6D63C7.quest_desc: [
+		"Starlight の最も高い場所は、山の上にある Permafrost Forests です。\n\n高地にあるため非常に寒く、雪と氷で覆われています！\n\n少なくとも、フレンドリーなモブたちは寒さを楽しんでいるようです！"
+		"{image:atm:textures/questpics/eternal/starlight_permafrost.png width:200 height:100 align:center}"
+	]
+	quest.2D457E53BB6D63C7.title: "Permafrost Forest"
+	quest.2DA8CE213AC3869B.quest_desc: ["Starlight Crystals は Crystallized Deserts の至る所で、さらには地下でも見つけることができます。\n\nアメジストと同じような働きをし、音も似ています！"]
+	quest.2DA8CE213AC3869B.title: "&b星明りの&dクリスタル"
+	quest.2E29DC243E8AD61E.quest_desc: [
+		"Shimmer Lacewing は特に何もせず、何もドロップしません。雰囲気を演出するだけです。\n\nまた、私が許容できる唯一の虫に似ています！"
+		"{image:atm:textures/questpics/eternal/starlight_shimmer.png width:150 height:100 align:center}"
+	]
+	quest.2E29DC243E8AD61E.title: "Shimmer Lacewing"
+	quest.2E9D3DA2DF3E3AC9.quest_desc: ["&5花びらの&b大鎌&rは、攻撃したすべての相手に毒を付与します。\\n\\nJEIには耕地を作れると書いてありますが、ゲーム内では作れません……\\n\\n&9水&rを叩くと大量のパーティクルが飛び散ります。\\n\\nおそらくこのアイテムは未完成なのだと思います。"]
+	quest.2E9D3DA2DF3E3AC9.title: "&5花びらの&b大鎌"
+	quest.2F3E7233129F2B89.quest_desc: [
+		"Luminofish と全く同じように動作しますが、これらは頭に角があります！"
+		"{image:atm:textures/questpics/eternal/starlight_fish2.png width:100 height:100 align:center}"
+	]
+	quest.2F3E7233129F2B89.title: "Luminaris"
+	quest.306A5B38B52F65F3.title: "&4アマラ琥珀のツルハシ"
+	quest.3124D945A54938C2.quest_desc: ["かつて&9沼地&rではSwamp Silver（深銀）が生成されていましたが、どこにでも生成されるよう昇格（あるいは降格でしょうか）したため、現在の&9沼地では瘴紫石&rが生成されるようになっています。"]
+	quest.3124D945A54938C2.title: "&9瘴紫石"
+	quest.315F1CB8158DFB92.title: "&5エーテルセントのフード"
+	quest.31DDEA54B6E81EEE.title: "&7深銀のヘルメット"
+	quest.337D376BE2653F0F.title: "&b永凍石のブーツ"
+	quest.34119FC1728B75B9.title: "&4アマラ琥珀のヘルメット"
+	quest.342EEB042DEC2B8C.quest_desc: ["マグマと間欠泉は The Abyss の底に生成されます。\n\nマグマは下降を助け、呼吸を維持するのに役立ちます。\n\n間欠泉は見た目がかっこいいだけです！"]
+	quest.342EEB042DEC2B8C.title: "マグマと間欠泉"
+	quest.34D7CA6F99B29C87.title: "&2気嚢のマスク"
+	quest.350A78BA973FD04B.quest_desc: [
+		"Tangled Hatred （タングルドの怨念） は Lunar Monstrosity （月光の怪物） をサポートするボスです。彼らは一緒にスポーンし、協力してあなたを倒そうとします。\n\nTangled Hatred （タングルドの怨念） は60ハートの体力を持ち、常に地面を移動して攻撃してきます。攻撃が当たると毒状態になります。\n\n倒すことができれば、Trapped Souls と Tenacious Vines をドロップします！"
+		"{image:atm:textures/questpics/eternal/starlight_hatred.png width:150 height:150 align:center}"
+	]
+	quest.350A78BA973FD04B.title: "Tangled Hatred （タングルドの怨念）"
+	quest.362F4CFD1B8B12B1.quest_desc: ["すべての生物は Ether の中で溶岩のように死んでしまいます。面白いことに、バケツに入れることはできます！\n\nEther を手に入れる唯一の方法は、Ether River で見つけることです。\n\n水が Ether に触れると、Thioquartz ブロックが形成されます！"]
+	quest.36BCCF7395658A5C.quest_desc: ["Starlight のボスは、それぞれの構造物に住んでいます。これらの構造物は（ありがたいことに）一般的ではないので、Seeking Eyes の助けが必要かもしれません。\n\nSeeking Eyes はエンダーアイのように機能し、右クリックで投げると、それを追いかけて構造物に到達できます。\n\n構造物を設定するには、特定のアイテムをオフハンドに持つ必要があります。例えば..."]
+	quest.36BCCF7395658A5C.title: "ボスを見つける"
+	quest.37355F60E45777FE.quest_desc: ["予言のオーブ(Orb of Prophecy)はクラフトするか、Gatekeeper を倒すことで入手できます！\n\nその主な用途はポータルの活性化ですが、他の用途も追加される予定です！"]
+	quest.37355F60E45777FE.title: "&3予言のオーブ"
+	quest.373CA701008A9584.quest_desc: ["&4しおれたクロスボウ&rを作るには、&9&l月光の怪物（Lunar Monstrosity）&rと&b&lスターライトゴーレム（Starlight Golem）&rの両方を倒す必要があります。\\n\\n&4しおれたクロスボウ&rは通常のクロスボウと似ていますが、放つすべての矢が衰弱と移動速度低下を付与します。"]
+	quest.373CA701008A9584.title: "&4しおれたクロスボウ"
+	quest.375F0A098589CF29.quest_desc: [
+		"Seeking Eyes を使用していると、突然地下に行ってしまうことに混乱するかもしれません。それは恐らく Golem Forge が地下深く、マイナスのY座標にあるからです。\n\n多くの曲がりくねった部屋があり、それぞれに戦利品、溶岩、凍結があります！私たちが探している部屋には Starlight Golem がいます！"
+		"{image:atm:textures/questpics/eternal/starlight_golemforge.png width:200 height:100 align:center}"
+	]
+	quest.375F0A098589CF29.title: "Golem Forge"
+	quest.378A7484CF999F03.quest_desc: ["水中にある小さなドールハウスにぴったりですね！\\n\\n歴史上、私以外にそんなアイデアを思いついた人が1人でもいればの話ですが……"]
+	quest.378A7484CF999F03.title: "&dラセンコンブ"
+	quest.37E49A1A6BA0E28D.title: "&5エーテルセントのマント"
+	quest.38CF9E6E7490BD50.title: "&6熱泉石のハンマー"
+	quest.39796595B42BB41E.quest_desc: ["&7エネルギー&bブーメラン&rは&8ゴーレム鋼&rで作られたユニークな武器です。\\n\\n使うには右クリックするだけです。これで投げることができます。\\n\\n（私が投げたことのあるものを除けば）他のあらゆるブーメランと同様に、あなたのもとへ戻ってきます。約10ブロック飛ぶか、ブロックに当たると戻ってきます。\\n\\nモブに当たるとダメージを与え、炎上させます。"]
+	quest.39796595B42BB41E.title: "&7エネルギー&bブーメラン"
+	quest.3991EEEFDD263A91.quest_desc: [
+		"夕暮れグモ は Lonestar Skeleton と同様に、敵対的でどこにでもスポーンします。\n\n5ハートを持っており、攻撃してきます。攻撃を受けると、数秒間発光効果がかかります。\n\n倒すと糸と目をドロップします！"
+		"{image:atm:textures/questpics/eternal/starlight_spider.png width:100 height:100 align:center}"
+	]
+	quest.3991EEEFDD263A91.title: "夕暮れグモ"
+	quest.3A33514BD62CD7D9.title: "&b永凍石の斧"
+	quest.3A6C912577A615EE.title: "&d星明りのダイヤモンドの剣"
+	quest.3AFEE53B4276F8CA.quest_desc: ["ようやくツールの登場です！\\n\\n&3アンダーマイナー&rはツルハシです。Y座標が低いほど採掘速度が上がるというギミックを持っています。\\n\\n一体どうやって自分の深さを測っているのでしょうね？"]
+	quest.3AFEE53B4276F8CA.title: "&3アンダーマイナー"
+	quest.3BAF4078F5776809.title: "&6熱泉石のチェストプレート"
+	quest.3C37018123D3653C.title: "&2気嚢のブーツ"
+	quest.3C74DAE7EC844A98.quest_desc: ["Lunar Berries は優れた食料源で、入手も非常に簡単です！\n\nLunar Tree の葉から下向きに生えており、Glow Berries のようにツタから Berry を摘み取ることができます。\nこれらは食料ポイントと満腹度がはるかに高いです！"]
+	quest.3C74DAE7EC844A98.title: "&3ルナベリー"
+	quest.3CAD0701EC16C2D8.quest_desc: [
+		"暗い沼地は Starlight の世界に点在しています。\n\nここでは多くの植物、動物、そしてもちろん泥を見つけることができます"
+		"{image:atm:textures/questpics/eternal/starlight_swamp.png width:200 height:100 align:center}"
+	]
+	quest.3CAD0701EC16C2D8.title: "暗い沼地"
+	quest.3D26E7BFE0AA964A.quest_desc: [
+		"ルミノフィッシュは The Abyss に生息する発光する魚です。\n\n通常の魚のように行動します。釣ることができ、バケツに入れることもでき、調理することもできます！"
+		"{image:atm:textures/questpics/eternal/starlight_fish1.png width:100 height:100 align:center}"
+	]
+	quest.3D26E7BFE0AA964A.title: "ルミノフィッシュ"
+	quest.3D4032E7119AF8B7.quest_desc: ["Sonar Bombs は Crystallized Moths からドロップする Shivering Gel で作られます。\n\n広範囲のMobやプレイヤーにダメージを与えることができます！また、プレイヤーの画面を揺らし、大きな効果音を鳴らします。\n\n混乱を引き起こすので、フレンドにだけ使用してください！"]
+	quest.3D4032E7119AF8B7.title: "&5音響爆弾"
+	quest.3D7CEED6B974ED8C.title: "&5エーテルセントのブーツ"
+	quest.40786B63E2901D11.quest_desc: [
+		"Cursed Garden の説明をしましょう...これは巨大な迷路です！"
+		""
+		"各側面に入り口があり、中央にある 月光の怪物 と タングルドの怨念 のボスまでの道を探る必要があります！"
+		""
+		"迷路の至る所にルートと Tangled が入った宝箱があります！"
+		"{image:atm:textures/questpics/eternal/starlight_maze.png width:150 height:150 align:center}"
+	]
+	quest.40786B63E2901D11.title: "Cursed Garden"
+	quest.40C776497D68367F.quest_desc: ["ツタ、赤と青のクリスタルモスカーペット、ルナーベリー、洞窟モス、そして赤と青のクリスタルルーツ。\n\nこれらはシーキングアイと共にオフハンドで使用することで、呪われた庭園を見つけることができます"]
+	quest.40C776497D68367F.title: "モンストロシティアイテム"
+	quest.41197BEBED4A9B69.title: "&7深銀のクワ"
+	quest.4147D247E4D754D0.quest_desc: [
+		"Gleech は Crystallized Desert でスポーンする小さな生物です。\n\n彼らは執拗にあなたの血を求めており、それは暴力的な方法でも同様です。幸いなことに、彼らは4ハートしか持っていません！\n\n倒すと卵をドロップすることがあり、それは投げることができます"
+		"{image:atm:textures/questpics/eternal/starlight_gleech.png width:100 height:100 align:center}"
+	]
+	quest.4147D247E4D754D0.title: "Gleech"
+	quest.41C70F0873E14307.quest_desc: ["砂漠に木があります！\n\nいや、待てよ、木があった..."]
+	quest.41C70F0873E14307.title: "&8枯れたルナの原木"
+	quest.429785E8F64929CE.quest_desc: ["Starlight ディメンションに行くには、オーバーワールドで Portal Ruins を見つける必要があります。\n\nそこで Gatekeeper を見つけ、右クリックして会話を開始し、決闘を挑みましょう！ 注意してください、彼らはとても強いです。\n\n決闘に勝利すると、いくつかのアイテムが贈られ、その中に予言のオーブ(Orb of Prophecy)があります。ポータルをオーブで右クリックして起動させましょう！そして中に入ると..."]
+	quest.429785E8F64929CE.title: "Gatekeeper と Gate"
+	quest.45AA690C89BF6845.title: "&6熱泉石のレギンス"
+	quest.45B0442B80A7C7FB.title: "&9瘴紫石の斧"
+	quest.45D73CA0A7BE4666.quest_desc: ["&e繁茂した浅い海&rはその名の通り、植物がたくさん生えていて、それほど深くありません！\\n\\n深さは20ブロックほどしかありません。"]
+	quest.45D73CA0A7BE4666.title: "&e繁茂した浅い海"
+	quest.46E32356964E56A0.title: "&7深銀のレギンス"
+	quest.470EA6870DBBB352.title: "&7深銀のチェストプレート"
+	quest.474C8AF9D536D4E7.title: "&6熱泉石のシャベル"
+	quest.47CB136D7764B86D.quest_desc: ["Torreya のツタは Torreya の木から垂れ下がっているのが見つかります。\n\nそれらは他の方法では設置できないため、垂れ下がっています...\n\nツタの下部にある球根は光を放ちます！"]
+	quest.47CB136D7764B86D.title: "&eカヤのツタ"
+	quest.47DF2314B10146E9.title: "&6熱泉石のツルハシ"
+	quest.484ABFF266C8791E.quest_desc: ["オーブフローラは海底から生える植物です。\n\n収穫はいつでもできますが、オーブフローラライトが欲しい場合は待つ必要があります！\n\n海面まで成長すると花が咲きます。花が咲いた後にライトが成長します！"]
+	quest.484ABFF266C8791E.title: "&eオーブフローラ"
+	quest.49D1EA8E812A12F6.quest_desc: ["ただの素敵な植物です。 \\n\\n収集するには沼地の銀の鎌が必要です！ \\n\\nなぜ植物に興味を持ったことがないのかわかりませんが、葦は私にとってクールです。水辺にあることや、ガマがコーンドッグのように見えることかもしれません。わかりませんが、私は好きです。"]
+	quest.49DC0BD7DC1B893C.quest_desc: ["深淵は Starlit Seas 内の深い溝です。これらは -50まで下がっています！\n\n複数の色の石の層で縁取られており、多くの異なるブロック、苔、そして魚が生息しています！"]
+	quest.49DC0BD7DC1B893C.title: "深淵"
+	quest.4A54288FD22C903D.quest_desc: ["Velvetumoss は The Abyss で生成されます。\n\n緑色のものを採掘すると Velvetumoss Ball を入手でき、食べることもスライムボールを作ることもできます！\n\n赤色のものはきれいな植物を生成します！"]
+	quest.4A54288FD22C903D.title: "&2ベルベットの苔&fと&4赤色&fバージョン"
+	quest.4A5EA948F5DCEB73.quest_desc: ["Swamp Silver は Nightfall Mud の中で稀に見つけることができます。\n\n防具とツールを作るのに使用できます！"]
+	quest.4A5EA948F5DCEB73.title: "&7深銀"
+	quest.4B097031A3EE930B.title: "&b永凍石のクワ"
+	quest.4B13835110F1FE82.title: "&7深銀の鎌"
+	quest.4C23D7E3DC8327C2.quest_desc: ["Lunar Monstrosity （月光の怪物） を倒すには、火をつける必要があります！\n\n火打石と鋼鉄か Saltpeter Matchbox を使用できます。\n\nMatchbox の方が個人的にはふさわしいと思います！"]
+	quest.4C23D7E3DC8327C2.title: "燃やせ！"
+	quest.4C72D2BB6785CC78.title: "&c星火のシャベル"
+	quest.4D0B50731FED3CEE.quest_desc: ["Cresant Spear を入手するには、Lunar Monstrosity （月光の怪物） と Tangled Hatred （タングルドの怨念） がドロップするアイテムからクラフトするか、Lunar Monstrosity （月光の怪物） からドロップさせる必要があります（基本的にはどちらにしても倒す必要があります）。\n\nこの槍は Trident のように使ってモブを攻撃したり、右クリックを押し続けることで前方に飛ばすことができます。2番目の攻撃でモブに当たると、近くのモブにもダメージを与えます"]
+	quest.4D0B50731FED3CEE.title: "&b三日月の&5槍"
+	quest.4D4DE266A2A325B0.quest_desc: ["Redstone、Golem Steel、Oxidized Golem Steel は Golem Forge を見つけるために使用されるアイテムです。\n\nこれらのいずれか（おそらく Starlight の地下で生成される Redstone）をオフハンドに持ち、Seeking Eye を使用して地下にある Golem Forge を見つけてください！"]
+	quest.4D4DE266A2A325B0.title: "Golem アイテム"
+	quest.4D53D9BBD8279282.quest_desc: ["Lunar Tree は巨大な樹から小さな樹まで様々なサイズがあります。利用可能なスペースに合わせて成長します！（密集した森の説明になります）。\n\n通常の苗木のように植えることができ、葉から Lunar Berry が生成されることがあります！"]
+	quest.4D53D9BBD8279282.title: "&3ルナの木"
+	quest.4D8C9960BB675221.quest_desc: ["面白い名前ですね！"]
+	quest.4DBC3B4D38CC6152.quest_desc: [
+		"Crystallized Moth は Crystallized Desert の深くでスポーンします"
+		""
+		"彼らは中立的で、大量のダメージを与えるので攻撃しないことをお勧めします！"
+		""
+		"また、10ハートを持っており、倒すと Starlight Crystal か Shivering Gel をドロップすることがあります"
+		"{image:atm:textures/questpics/eternal/starlight_moth.png width:125 height:100 align:center}"
+	]
+	quest.4DBC3B4D38CC6152.title: "Crystallized Moth"
+	quest.5003365C2A7B4B53.title: "&c星火の剣"
+	quest.50674FE3C6BE9990.quest_desc: [
+		"通常の Starlight Forest と同じですが、木々の間隔が狭くなっています！"
+		"{image:atm:textures/questpics/eternal/starlight_dense.png width:200 height:100 align:center}"
+	]
+	quest.50674FE3C6BE9990.title: "密集した Starlight Forest"
+	quest.50EC8F8CD04D9598.title: "&5星の怒り"
+	quest.516AC1F0E0BCAE55.quest_desc: ["Frozen Tubes は Golem Forge の Freezes からドロップします。\n\nポーションのように投げることができ、当たった相手にダメージを与えます"]
+	quest.516AC1F0E0BCAE55.title: "&bフリーズチューブ"
+	quest.51B1AF28328FFBAD.quest_desc: ["&cラセンコンブの森&rは、木材マニアにとっては非常にがっかりなバイオームです。\\n\\nこのバイオームは森ではなく海なのです！しかも木が生えている海バイオーム（それは&e繁茂した浅い海&r）ですらありません。\\n\\nごめんなさい。"]
+	quest.51B1AF28328FFBAD.title: "&cラセンコンブの森"
+	quest.51B6D203E28D92BE.quest_desc: ["&5流星雨&rを待つのが面倒ですか？それなら自分で起こしてしまいましょう！\\n\\n&5星引きのロケット&rは通常の花火と同じように振る舞います。空へ飛んで綺麗な花火を上げますが、それだけでなく&5流星雨&rも呼び起こします。\\n\\nそう、発射した場所に&5流星雨&rを発生させてくれるのです。\\n\\nただしクールダウンはあります。"]
+	quest.51B6D203E28D92BE.title: "&5星引きのロケット"
+	quest.5244B2D6B5FA0487.quest_desc: [
+		"結晶化した砂漠は通常の砂漠が紫色に染まったように見えます。\n\nまた、巨大な結晶が生成されます。通常の砂漠にはないはずですよね..."
+		"{image:atm:textures/questpics/eternal/starlight_desert.png width:200 height:100 align:center}"
+	]
+	quest.5244B2D6B5FA0487.title: "結晶化した砂漠"
+	quest.5282190D0C0C2AA9.quest_desc: ["&d星明りのダイヤモンド&rは&9&lStarlight&rの地下深く、どこにでも生成されます。\\n\\nヴォイドストーンの周辺で見つかるはずです。\\n名前にダイヤモンドと付いていることからも分かる通り、ツールや武器の素材として非常に優秀です。"]
+	quest.5282190D0C0C2AA9.title: "&d星明りのダイヤモンド"
+	quest.53149C516E544FE9.quest_desc: ["&5クリーテオ&rと&5小さなクリーテオ&rは&5流星雨&rから出現することがあります。\\n\\n&5クリーテオ&rは中立的で、先に攻撃しない限り襲ってきません。体力は&4ハート&r8個分です。\\n\\n攻撃すると転がりながらこちらへ向かい、点滅を始めます。ぶつかって少しダメージを与えてくるだけでなく、爆発もします！爆発までには少し時間があるので逃げる余裕はありますが、爆発すると中から……\\n\\n&5小さなクリーテオ&rがスポーンします！こいつらは大きい方よりもずっと友好的ではありません。\\n\\n&5小さなクリーテオ&rはあなたに向かって飛んできて爆発します。体力は&4ハート&r2.5個分しかありません。\\n\\n（爆発ではなく）直接倒すと、どちらも&5エーテルセント&rと&5クリーテオの皮&rをドロップします。"]
+	quest.53149C516E544FE9.quest_subtitle: "宇宙から来たモブ？エイリアン？"
+	quest.53149C516E544FE9.title: "&5クリーテオ"
+	quest.5424A0E1292B13EE.quest_desc: ["Starlight の周りで Hot Pond を見つけることができます。 \n\n（これらはバイオームや構造物ではないので、見つけるには周りを探す必要があります！） \n\nその中で Thermal Springstone を見つけることができます"]
+	quest.5424A0E1292B13EE.title: "&6熱泉石"
+	quest.5466CB622A637DCD.quest_desc: ["Abyssal Fruit は技術的にはどの水域でも生成されますが、シマー川 に生息する唯一のアイテムです。\n\n海藻のように底から上に向かって成長しますが、グロウベリーのように果実が成長し、収穫することができます"]
+	quest.54DE8AAAE2181F18.quest_desc: ["Moonring Greatsword は両方のボスのドロップアイテムから作る必要があります！明らかに入手が最も難しく、最も強力です！\n\n1.9以前の通常の剣のように機能します。盾のように攻撃をブロックできますが、フルダメージを連打することはできません"]
+	quest.54DE8AAAE2181F18.title: "&d月輪の大剣"
+	quest.562B280928897E0D.title: "&d星明りのダイヤモンドのブーツ"
+	quest.564F0343B1704CE8.title: "&c星火のクロスボウ"
+	quest.5671D301C5264C7F.title: "&c星火のツルハシ"
+	quest.59613CCE59689263.quest_desc: ["&2トウイカ&rは&9&lStarlight&rの海を泳ぎ回る、チェスの駒（ルーク）のような形をした可愛いイカです。\\n体力は&4ハート&r5個分で、倒すと自身と気嚢をドロップします。"]
+	quest.59613CCE59689263.title: "&2トウイカ"
+	quest.5B737000D540ED48.title: "&4アマラ琥珀の鎌"
+	quest.5C11E99FF201C3F9.quest_desc: ["&8ゴーレム鋼の大剣&rはとても楽しい武器です。\\n\\nまず、ガードができます。右クリックするだけで攻撃を防御できます。\\n\\n次に、&bライトニングボール&rです！左クリックするたびに&8剣&rから3つの&bライトニングボール&rが放たれます。3つの球の間を&b雷&rが結び、触れたものすべてにダメージを与えます。さらにブロックで跳ね返ります。\\n\\nそれ抜きにしても、普通に優れた&8剣&rですよ！"]
+	quest.5C11E99FF201C3F9.title: "&8ゴーレム鋼の大剣"
+	quest.5D8E715CCB7ACCAC.title: "&d星明りのダイヤモンドのレギンス"
+	quest.5DFE3CB5B0130A7A.quest_desc: ["シマー川の上には豊富な植物があり、その一部の上に立つことができます！"]
+	quest.5DFE3CB5B0130A7A.title: "川の生態"
+	quest.5E8A1D47CF3C7ACF.title: "&a流璃のシャベル"
+	quest.60FDCA2FDFE74056.quest_desc: [
+		"ピンク色です！\n\nここでは Scarlet Trees とその下に積もった葉を見つけることができます。また、発光するキノコもここで見つけることができます！"
+		"{image:atm:textures/questpics/eternal/starlight_scarlet.png width:200 height:100 align:center}"
+	]
+	quest.60FDCA2FDFE74056.title: "スカーレットの森"
+	quest.61E11E4C358898D6.title: "&d星明りのダイヤモンドのヘルメット"
+	quest.62A11EEC976DA5C5.title: "&a錬金術師のローブ"
+	quest.62B44B688D09C939.quest_desc: ["&a流璃&rです！\\n\\n&c星火&rを手に持って右クリックすると投げることができます。モブに当てれば&c星火&rの効果を与え、砂に当てればその砂を&a流璃の原石&rに変えます。\\n\\nあとはその&a流璃の原石&rを精錬して鍛冶型と組み合わせれば、武器やツールを作ることができます。"]
+	quest.62B44B688D09C939.title: "&a流璃"
+	quest.62DA302CF53B7C39.title: "&6熱泉石のブーツ"
+	quest.62F33BBE7BDFE404.quest_desc: ["Wand of Teleportation は Lunar Monstrosity （月光の怪物） からのドロップアイテムで、そこでしか手に入りません！\n\nWand を右クリック長押しすると発動準備を開始し、離すと最後に見ていたブロックの位置にテレポートします！\n\nテレポート範囲はかなり広いですが、使用後にクールダウンがあります！"]
+	quest.62F33BBE7BDFE404.title: "&5転移の&7杖"
+	quest.6314B892B569A0A5.quest_desc: ["Starlight！\n\n常に夕暮れのディメンションで、これは変更できません。\n\n数十のバイオーム、Mob、ボス、そして発見できるブロックがあります！全て見つけることができますか？"]
+	quest.6314B892B569A0A5.title: "Eternal Starlight"
+	quest.63362CC33B39C627.quest_desc: [
+		"Starlit Sea は Warm Shores と陸地の間にある巨大な水域です。\n\nその中には多くの不思議なものが隠されており、成長しています！\n\nゴーグルを持ってきましたか？"
+		"{image:atm:textures/questpics/eternal/starlight_starlitsea.png width:200 height:100 align:center}"
+	]
+	quest.63362CC33B39C627.title: "Starlit Sea"
+	quest.636848ED1115A0B3.quest_desc: [
+		"Ratlins は地上で出現する平和的なモブです。\n\n倒すと Ratlin の肉、革、Cave Moss をドロップします。\n\nCave Moss は彼らを繁殖させるのに使えます！"
+		"{image:atm:textures/questpics/eternal/starlight_rat.png width:100 height:100 align:center}"
+	]
+	quest.636848ED1115A0B3.title: "Ratlins"
+	quest.641C74BFA03BC01F.title: "&b永凍石の盾"
+	quest.645380EA38544D3B.title: "&b永凍石のシャベル"
+	quest.64B6E1ABD471CF29.title: "&7深銀のブーツ"
+	quest.66536AAF9E98C3A6.title: "&9瘴紫石のクワ"
+	quest.66DE7EF4AFCE4F7A.title: "&7深銀のシャベル"
+	quest.687C51D915339086.title: "&a流璃の盾"
+	quest.68B2D3B985FC1378.quest_desc: [
+		"Torreya の木とツタに満ちた、明るく美しい森"
+		"{image:atm:textures/questpics/eternal/starlight_torreya.png width:200 height:100 align:center}"
+	]
+	quest.68B2D3B985FC1378.title: "Torreya の森"
+	quest.699C6DDE6B2D51C1.quest_desc: ["&2ジングルステムの木&rは水中で育ちます……現実世界にもこんな木があるのでしょうか？\\n\\n通常の葉ではなく、&2浮藻の葉&rが生えています。"]
+	quest.699C6DDE6B2D51C1.title: "&2ジングルステムの木&f？"
+	quest.6B00D5DBB3552F15.quest_desc: [
+		"Tangled は Cursed Garden 内にスポーンする敵です。\n\n体力は10ハートで、プレイヤーを叩いて攻撃してきます。攻撃を受けると、少量の毒効果を受けます。\n\n倒すとツタと骨をドロップし、さらに Tangled Skull をスポーンさせます！\n\nTangled Skull は Vex に似ており、ブロックを通り抜けて飛び回り攻撃してきます。体力は5ハートで、倒すとアイテムとして入手できます"
+		"{image:atm:textures/questpics/eternal/starlight_tangled.png width:150 height:100 align:center}"
+	]
+	quest.6B00D5DBB3552F15.title: "Tangled"
+	quest.6DCC11671A2BAA1C.quest_desc: ["&9&lStarlight&rの森では、ごく稀に&c鳥（セイカノトリ）&rに出会うことがあります。\\n巣の近くで2羽の&c鳥&rに種を与えると、ただの&c鳥&rから仲睦まじいツガイへと変わります。\\n\\n……というのは冗談ですが、2羽は巣の中で寄り添います。そのあと、あなたに贈り物を残してくれます。時にはその贈り物が……"]
+	quest.6DCC11671A2BAA1C.title: "鳥と……鳥？"
+	quest.6E970CF05B96EB20.quest_desc: ["ゴーレムにダメージを与えるには、電源を切る必要があります！\n\nそのためには、エネルギーブロックが青く光ったときに右クリックする必要があります。\n\n通常、ボス部屋の角に2つ、ゴーレムの上に2つあります！"]
+	quest.6E970CF05B96EB20.title: "電源を切る"
+	quest.6EC289857CDC4969.quest_desc: [
+		"Entsは Starlight の地表でスポーンする別の平和的なモブです。森にスポーンします！\n\n これらの小さな木は死亡時に棒、Lunar Berries、Lunar Leaves をドロップします。\n\nLunar Berries を使って繁殖させることができます！"
+		"{image:atm:textures/questpics/eternal/starlight_ent.png width:100 height:100 align:center}"
+	]
+	quest.6EC289857CDC4969.title: "エント"
+	quest.6ECDD55D55D4D44E.title: "&5落星の長弓"
+	quest.6F5F6BAB09CB4F5E.title: "&9瘴紫石の槍"
+	quest.70A82A5D17D558FB.quest_desc: ["Energy Sword は Starlight Golem からのみドロップします。\n\n通常の剣のように機能しますが、右クリックで Overwatch の Genji のように剣を振りながら突進することができます！"]
+	quest.70A82A5D17D558FB.title: "&bエネルギーの剣"
+	quest.70F8A8D6C442F2B6.title: "&a流璃のクワ"
+	quest.713548E540B18E07.quest_desc: ["Moonring Bow は Lunar Monstrosity （月光の怪物） からのみドロップします。\n\n通常の弓のように矢を放ちますが、矢が飛んだ方向と同じ方向に地面から突起が出現します！"]
+	quest.713548E540B18E07.title: "&9月輪の弓"
+	quest.713EF442D59501BA.quest_desc: ["Chain of Souls は Tangled Hatred （タングルドの怨念） と Lunar Monstrosity （月光の怪物） のドロップアイテムからのみ作成できます。\n\nこれはグラップリングフックです！右クリックで投げ出し、何かに当たると引き寄せられ始めます。解除するには再度右クリックする必要があります。\n\nまた、ATM Star にも必要です！"]
+	quest.713EF442D59501BA.title: "&5魂の&9鎖"
+	quest.71C58666D4BC2508.quest_desc: ["火打石と鋼鉄のように使えます！"]
+	quest.71C58666D4BC2508.title: "&e硝石のマッチ箱"
+	quest.7322332BB6CF5CF7.title: "&7深銀のブラシ"
+	quest.7618153D6613790E.title: "&6熱泉石の大鎌"
+	quest.76BFC5815FC6565C.quest_desc: ["&9&lStarlight&rの地上では、ごく稀に&5流星雨&rが発生することがあります。\\n\\n現実世界で数メートル先に隕石の破片が落ちてきたら恐ろしいことですが、&2&lMinecraft&rではむしろ恵みです！\\n\\nこれが発生すると、隕石が落ちた地面に&5エーテルセント&rという素材が出現します。また、同じ隕石からモブがスポーンすることもあります！"]
+	quest.76BFC5815FC6565C.title: "&5流星雨"
+	quest.770C0975CA61CE46.quest_desc: ["Glacite は Permafrost Forest の地下深くで見つけることができます。\n\n凍結ダメージに対して効果のある防具やツールを作るのに使用できます！"]
+	quest.770C0975CA61CE46.title: "&b永凍石"
+	quest.7798BC7C5112D6FB.title: "&b永凍石のレギンス"
+	quest.78D26411B482CD5A.title: "&d星明りのダイヤモンドのシャベル"
+	quest.79B03F769746784A.title: "&9瘴紫石のツルハシ"
+	quest.79B33E4691E6CB45.title: "&a流璃の剣"
+	quest.7A16D2EB63359294.quest_desc: [
+		"Aurora Deer は寒冷地に住む友好的な蹄を持つ動物です。\n\nこの鹿は攻撃してきませんが、走っているときに邪魔をすると角が当たるかもしれません。\n\n角は死亡時にドロップすることがあり、武器やクワとして使用できます！\n\n革や Aurora Deer Steak もドロップすることがあります"
+		"{image:atm:textures/questpics/eternal/starlight_deer.png width:200 height:100 align:center}"
+	]
+	quest.7A16D2EB63359294.title: "オーロラディア"
+	quest.7AB2FECE47F558F8.quest_desc: ["Stellagmite は Starlight の地下で見つけることができます。\n\n通常の石のように他のブロックに加工することができます。\n\nその溶融版は通常のマグマブロックとして機能します！"]
+	quest.7AF8567CF8C543F7.title: "&6熱泉石の斧"
+	quest.7B5D34650BBD97D9.quest_desc: ["Starlight ディメンションでは、とても稀に流星群が発生することがあります。\n\nほとんどの場合、流星は小さく、地面に到達する前に消滅します。\n\nしかし、一部は大きく生き残り、そこで Aethersent Ore を見つけることができます！"]
+	quest.7B5D34650BBD97D9.title: "&5エーテルセント"
+	quest.7B937E68FEFBBA98.title: "&d星明りのダイヤモンドのチェストプレート"
+	quest.7C53F52992EA2064.title: "&4アマラ琥珀のシャベル"
+	quest.7D68FD0637351E02.title: "&6熱泉石のヘルメット"
+	quest.7D7BD1458CF12021.quest_desc: ["砂漠なので当然サボテンがあります！\n\nサボテンが完全に成長すると、上部に果実が生えてきます！"]
+	quest.7D7BD1458CF12021.title: "&5ルナリスサボテン"
+	quest.7E90138B0A2C3210.quest_desc: ["Northland Treesは永久凍土の森に生える大きな頑丈な木です。\n\nトウヒのようですがもっと明るい色をしています！アルビノのトウヒかもしれません。\n\n苗木は草ブロックではなく土に2x2で植える必要があります"]
+	quest.7FBB431AC055FE93.quest_desc: ["Soulit Spectator は Trapped Soul と Nightfal Spider Eye で作成されます。\n\nTom Clancy's Splinter Cell の Sticky Camera のように動作します。右クリックで Spectator を送り出し、しばらくするとその視点から見ることができます。自分自身も見ることができます！\n\n途中で終了することはできないので、使用する際は注意が必要です。また、耐久値とクールダウンがあります"]
+	quest.7FBB431AC055FE93.title: "&7スペクテイターアイ"
+	quest.7FBD51663C1A711A.title: "&4アマラ琥珀の剣"
+	quest.7FF77463F2A0E210.quest_desc: ["Nightfall Mud は Dark Swamps でのみ見つけることができます。\n\nこれを使ってより多くのブロックを作ることができます！"]
+	task.0AD8AC7ECCD8002A.title: "AllRightsReserved"
+	task.2510A7EE5D886B63.title: "AllRightsReserved"
+	task.452736994864F623.title: "シマーの川を訪れる"
+	task.67690077D4273A36.title: "スターライトへいざ征かん"
+}

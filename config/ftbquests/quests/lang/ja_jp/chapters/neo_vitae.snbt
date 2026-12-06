@@ -1,0 +1,619 @@
+{
+	quest.02B5E57E9E803F78.quest_desc: [
+		"Sentient防具はツールと同じ仕組みで機能します。身につけてさまざまな試練に身を投じることで、経験から学習して成長していきます。"
+		""
+		"必須ではありませんが、Sentient武器と非常に相性が良い防具ラインです。"
+	]
+	quest.02B5E57E9E803F78.quest_subtitle: "意思を持つ防具"
+	quest.02B5E57E9E803F78.title: "意思を宿す外殻"
+	quest.02DF776F9A4C9CB1.quest_desc: [
+		"深層の回廊を徘徊する&6Daemonium Pestis&rは、疫病を運ぶ者であり、この魔界に棲む十種の魔物のひとつです。"
+		"1体討伐して討伐録に記録しましょう。希少な種ほど奥の部屋に潜んでいます。"
+	]
+	quest.02DF776F9A4C9CB1.quest_subtitle: "魔界に棲む十種のひとつ"
+	quest.02DF776F9A4C9CB1.title: "Daemonium Pestis"
+	quest.07C69759A6163F2D.quest_desc: [
+		"&6Master Ritual Stone&rの周囲に、風・土・火・Deusの各属性の儀式石（Ritual Stone）を配置します。石の並べ方によって発動する儀式が決まります。"
+		""
+		"まずはMaster Ritual Stoneと、各属性の儀式石をひと通りクラフトしましょう。"
+	]
+	quest.07C69759A6163F2D.quest_subtitle: "配置パターンが儀式を決める"
+	quest.07C69759A6163F2D.title: "儀式石とマスターストーン"
+	quest.09DEA44456CD5010.quest_desc: [
+		"ティアIIの儀式&6Breaching the Edge of Demon Realm&rを行うと、次元のベールが切り裂かれ、跡地に&lInversion Pillar&rが出現します。それに触れることで向こう側へ渡れます。"
+		""
+		"ここがデーモンレルム（Demon Realm）の入門用小空間である&6Antechamber（前室）&rへの入り口です。"
+	]
+	quest.09DEA44456CD5010.quest_subtitle: "ティアIIの儀式で切り裂く"
+	quest.09DEA44456CD5010.title: "ベールの突破"
+	quest.0ACA535425EA6A81.quest_desc: [
+		"どの儀式も起動するには&6Activation Crystal&rが必要です。低ティアの儀式にはWeakを、Deus石で組む大規模な儀式にはAwakenedやDivinusを使用します。"
+		""
+		"Weakの結晶は序盤から安価に作れますが、上位の結晶は魔界の素材が必要になります。（任意）"
+	]
+	quest.0ACA535425EA6A81.quest_subtitle: "儀式の起動キー"
+	quest.0ACA535425EA6A81.title: "起動の結晶"
+	quest.0BA0AA8A6F07D383.quest_desc: [
+		"Tabula Vitaeまたは祭壇から&6Arcane Scribe Tool&rを手に入れましょう。これは錬金陣（Alchemy Array）を構成する魔法円を描くための道具です。"
+		""
+		"これで地面に描き込むと、魔法陣の線が光を帯びて浮かび上がります。"
+	]
+	quest.0BA0AA8A6F07D383.quest_subtitle: "魔力を帯びたチョーク"
+	quest.0BA0AA8A6F07D383.title: "秘術の描線具"
+	quest.0E3971A4FB822ED0.quest_desc: [
+		"祭壇はすべての環を備え、オーブは魂と結ばれ、オーラは満ち溢れ、魔界をも踏破しました。これでヴィタエマンシーのすべてを手中に収めたことになります。"
+		""
+		"チャプターはここで一区切りですが、このMODの歩みは終わりません。ネットワークも儀式もダンジョンも、今後も大いに恩恵をもたらしてくれるはずです。"
+	]
+	quest.0E3971A4FB822ED0.quest_subtitle: "頂点とは生き様そのもの"
+	quest.0E3971A4FB822ED0.title: "ヴィタエマンシーの達人"
+	quest.11721D2D8F03C20F.quest_desc: [
+		"&6Petty Spiritus Gem&rは最大64のSpiritusを蓄えられ、近くに落ちたSpiritusの粒子を自動で吸収します。"
+		""
+		"上位のティア（Lesser: 256、Common: 1,024、Greater: 4,096、Grand: 16,384）は、前の段階のジェムを核にして順番に鍛造していきます。"
+	]
+	quest.11721D2D8F03C20F.quest_subtitle: "64個の小さな魂"
+	quest.11721D2D8F03C20F.title: "極小のジェム"
+	quest.11F6669733F1420B.quest_desc: [
+		"&6Magus Orb&rはアニマ容量&l1,000,000 EV&rを誇ります。いよいよ7桁の貯蔵量です。"
+		""
+		"多くの本格的な儀式は、このオーブの容量を基準にコストが設計されています。"
+	]
+	quest.11F6669733F1420B.quest_subtitle: "7桁に至る魂の器"
+	quest.11F6669733F1420B.title: "熟練者のオーブ"
+	quest.16F8403D1836717A.quest_desc: [
+		"任意のオーブを&lオフハンド&rに持って使用ボタンを押すと、前方に結晶の障壁（Sanguine Ward）が展開し、矢やトライデント、火球といった遠距離攻撃をすべて防いでくれます。"
+		""
+		"展開中は毎秒50 EVを消費し、遠距離攻撃のみを防ぎます。近接攻撃はそのまま貫通するのでご注意ください。（任意）"
+	]
+	quest.16F8403D1836717A.quest_subtitle: "矢の雨を弾く壁"
+	quest.16F8403D1836717A.title: "鮮血の障壁"
+	quest.18CD5EBD9682E855.quest_desc: [
+		"ティアIVのルーンは数値面を劇的に引き上げます。速度IV、容量IV、生贄倍率など、強力な強化が可能です。"
+		""
+		"見返りが大きい分、構築にかかるコストも跳ね上がります。"
+	]
+	quest.18CD5EBD9682E855.quest_subtitle: "速度IV・容量IV"
+	quest.18CD5EBD9682E855.title: "ティアIV: 第4の環"
+	quest.19891A8F26FBAB0A.quest_desc: [
+		"&6Divination Sigil&rは祭壇やアニマの状態、つまりEVの残量や進行中のクラフト、祭壇に不足しているものなどを読み取って教えてくれます。"
+		""
+		"仕組みに慣れるまでは、常に1つ持ち歩いておくと便利です。"
+	]
+	quest.19891A8F26FBAB0A.quest_subtitle: "何でも教えてくれるシジル"
+	quest.19891A8F26FBAB0A.title: "陣を見通す瞳"
+	quest.1B6642BBDAEB2BD5.quest_desc: [
+		"&6Veneficus Orb&rはアニマの上限を&l150,000 EV&rまで引き上げます。ここからは儀式やAthanorの作業でEV消費が一気に増えていきます。"
+		""
+		"引き続きEVを溜め続けましょう。以前使っていた下位のオーブでも問題なくチャージできます。"
+	]
+	quest.1B6642BBDAEB2BD5.quest_subtitle: "6桁の世界へ"
+	quest.1B6642BBDAEB2BD5.title: "魔術師のオーブ"
+	quest.1BBABB2106D321A4.quest_desc: [
+		"祭壇の隣に設置した&6Orb Vitae Link&rにオーブをセットしておけば、アニマネットワークへのEV充填を休むことなく自動で行ってくれます。"
+		""
+		"手間をかけずに儀式用のEVを維持できる便利な手段です。（任意）"
+	]
+	quest.1BBABB2106D321A4.quest_subtitle: "完全自動の魂充填"
+	quest.1BBABB2106D321A4.title: "オーブリンク"
+	quest.1C43D98AB4E51F15.quest_desc: [
+		"&6Incense Altar（香の祭壇）&rは静穏（Tranquility）ブロックの庭園の中心に設置するもので、自身の血を捧げる際の獲得量を大きく増やす&6Blessed Sacrifice&r効果を付与します。"
+		""
+		"周囲に道（Path）のリングと静穏ブロックを並べて庭園を広げましょう。最適な配置はプランナーサイトで計算できます。"
+	]
+	quest.1C43D98AB4E51F15.quest_subtitle: "勝利の香り"
+	quest.1C43D98AB4E51F15.title: "香の祭壇"
+	quest.1CBBEFE4A84ABA45.quest_desc: [
+		"&6Spiritus Conduit&rは東西南北それぞれ16ブロックの範囲を探知し、オーラの濃い方から薄い方へと引き込んでチャンク間のバランスを均等化します。元のチャンクを完全に枯渇させることはありません。"
+		""
+		"オーラが飽和したチャンクから作業場まで数珠つなぎに配置してみましょう。（任意）"
+	]
+	quest.1CBBEFE4A84ABA45.quest_subtitle: "怪しげな配管工事"
+	quest.1CBBEFE4A84ABA45.title: "オーラの移送"
+	quest.1F7ACF813D8804A6.quest_desc: [
+		"&6Alchemy Array（錬金陣）&rは円の中に2つのアイテムを捧げて起動します。組み合わせによって新たなアイテムをクラフトするものもあれば、その場で特殊な効果を発動するものもあります。"
+		""
+		"最初のシジルである&6Divination Sigil&rも、この錬金陣のレシピから作られます。"
+	]
+	quest.1F7ACF813D8804A6.quest_subtitle: "2つの捧げ物、1つの願い"
+	quest.1F7ACF813D8804A6.title: "意志の魔法陣"
+	quest.22CB17C102BB6773.quest_desc: [
+		"拠点に戻ったらWeak TauをStrong Tauへと育て、さらに絞ってTau Oilに精製できます。香の祭壇の庭園はこれを大いに活用します。"
+		""
+		"このオイルは上位のAlchemy Flaskを作るための試薬としても使われます。"
+	]
+	quest.22CB17C102BB6773.quest_subtitle: "庭園の燃料"
+	quest.22CB17C102BB6773.title: "Tauの精製"
+	quest.22D7D3FBACEBE7FB.quest_desc: [
+		"&6ネクロマンシー（Necromancy）&rのシジルは、解呪するまでこちらのために戦ってくれるハスク、スケルトン、ストレイの従者を蘇らせます。"
+		""
+		"従者を維持している間はアニマのEVを消費し続けます。（任意）"
+	]
+	quest.22D7D3FBACEBE7FB.quest_subtitle: "今月の優秀社員: 死者たち"
+	quest.22D7D3FBACEBE7FB.title: "仕える死者たち"
+	quest.2355A35C8F4C6A30.quest_desc: [
+		"第3の環が完成すると、さらに上位のルーンと、その先に控えていたすべてのレシピが開放されます。"
+		""
+		"ここから祭壇は単なる作業台ではなく、本格的な生産拠点へと姿を変えます。"
+	]
+	quest.2355A35C8F4C6A30.quest_subtitle: "生産工場が稼働"
+	quest.2355A35C8F4C6A30.title: "ティアIII: 深層のルーン"
+	quest.24C0619EB4A13CA3.quest_desc: [
+		"&6Routing Node&rで搬入元と搬出先を指定し、コンジット（Routing Conduit）で流れを繋ぎ、&6Master Routing Node&rが全体の制御を取りまとめます。"
+		""
+		"最初は供給側1つ・消費側1つの小規模な構成から始めてみましょう。（任意）"
+	]
+	quest.24C0619EB4A13CA3.quest_subtitle: "怪しげな配管工事"
+	quest.24C0619EB4A13CA3.title: "血管の敷設"
+	quest.2774F4E92DC99642.quest_desc: [
+		"Blessed Sacrificeは右クリックでの血の捧げ物の価値を大幅に高めますが、その直後に&lSoul Fray（魂の摩耗）&rというクールダウンが付与され、次の捧げ物の効率が低下します。"
+		""
+		"そのため「祝福を受ける→捧げる→休む」というサイクルで回すのが基本です。（任意）"
+	]
+	quest.2774F4E92DC99642.quest_subtitle: "勝利の香り"
+	quest.2774F4E92DC99642.title: "Soul Fray（魂の摩耗）"
+	quest.298458E916F65407.quest_desc: [
+		"オーラは&lチャンク単位&rで管理されています。あるチャンクで燃やしたSpiritusはそのチャンクにのみ蓄えられ、各アスペクトの上限は100です。"
+		""
+		"中盤以降のほとんどの装置は、インベントリではなく周囲のオーラからSpiritusを消費して動作します。"
+	]
+	quest.298458E916F65407.quest_subtitle: "魂が宿る局所空間"
+	quest.298458E916F65407.title: "世界を隔てるオーラ"
+	quest.29953F9E8F0A0D7B.quest_desc: [
+		"深層の回廊を徘徊する&6Daemonium Cruoris&rは、血に飢えた狩人であり、この魔界に棲む十種の魔物のひとつです。"
+		"1体討伐して討伐録に記録しましょう。希少な種ほど奥の部屋に潜んでいます。"
+	]
+	quest.29953F9E8F0A0D7B.quest_subtitle: "魔界に棲む十種のひとつ"
+	quest.29953F9E8F0A0D7B.title: "Daemonium Cruoris"
+	quest.29B003254299103C.quest_desc: [
+		"GreaterやGrandのジェムは、膨大な容量をわずか1スロットに凝縮して持ち運べます。"
+		""
+		"Greaterティアを作るにはTabula Spiritus、Weak Blood Shard、Spiritus Crystalが必要です。（任意）"
+	]
+	quest.29B003254299103C.quest_subtitle: "より大きな器"
+	quest.29B003254299103C.title: "さらなる上位へ"
+	quest.2C0A6D0EC40C766A.quest_desc: [
+		"深層の回廊を徘徊する&6Daemonium Ignis&rは、燃え盛る炎の存在であり、この魔界に棲む十種の魔物のひとつです。"
+		"1体討伐して討伐録に記録しましょう。希少な種ほど奥の部屋に潜んでいます。"
+	]
+	quest.2C0A6D0EC40C766A.quest_subtitle: "魔界に棲む十種のひとつ"
+	quest.2C0A6D0EC40C766A.title: "Daemonium Ignis"
+	quest.2C178EF05E31AE9A.quest_desc: [
+		"内部にある各&6Dungeon Seal&rを開けるには&lSimple Dungeon Key&rが必要ですが、これはこのダンジョン内のチェストからしか手に入りません。外から持ち込んだ鍵では開きません。"
+		""
+		"チェストからはエンチャント付き装備や塗油（Anointment）、Spiritus、そして最初のTau作物などが手に入ります。"
+	]
+	quest.2C178EF05E31AE9A.quest_subtitle: "鍵はクラフトではなく戦利品"
+	quest.2C178EF05E31AE9A.title: "前室（Antechamber）"
+	quest.2E22A601DC126B7B.quest_desc: [
+		"&6Spiritus（スピリタス）&rは血に代わる第2の資源、すなわち魂の通貨です。ダガーで印をつけて敵を倒すか、Sentientの剣で討伐することで獲得できます。"
+		""
+		"そのままではドロップアイテムでインベントリが埋まってしまうため、ジェムに収めるのが基本です。"
+	]
+	quest.2E22A601DC126B7B.quest_subtitle: "第2の財布"
+	quest.2E22A601DC126B7B.title: "無から生まれる結晶"
+	quest.332F3C08E4014F63.quest_desc: [
+		"&6Spirit Accumulator&rは特定のアスペクトのSpiritusを1,000まで貯蔵できる浮遊タンクで、ルーティングネットワークから直接引き出すことも可能です。"
+		""
+		"Athanorを使い、Rawのオーラが45以上あるチャンクで、Animus Mote、Common Spiritus Gem、Tabula Spiritus、Rawの結晶（Spiritus Crystal）、Blood Tank、そして2,000 mBのEVを材料に鍛造します。"
+	]
+	quest.332F3C08E4014F63.quest_subtitle: "1,000の貯蔵タンク"
+	quest.332F3C08E4014F63.title: "Spirit Accumulator"
+	quest.3617A216FF8BC06C.quest_desc: [
+		"このダンジョンは訪れるたびにパズルのように構造を再構成します。部屋自体は同じでも、マップの繋がりは毎回変化します。"
+		""
+		"&6空間の歪み（Spatial Distortions）&rには注意してください。虚空の触手が伸びる部屋には、Mines（鉱山エリア）への入り口やForeman（監督官）の扉が隠されており、出現時には魔界自体が警告を発します。"
+	]
+	quest.3617A216FF8BC06C.quest_subtitle: "同じ部屋、新たな恐怖"
+	quest.3617A216FF8BC06C.title: "無限の領域（Endless Realm）"
+	quest.36BA45620B2BED5B.quest_desc: [
+		"&6Rune of the Orb（オーブのルーン）&rは、Divinus Orbの上限すら超えてアニマの最大容量を拡張します。"
+		""
+		"最上位のオーブでも容量が足りない場合は、このルーンでさらに底上げしましょう。（任意）"
+	]
+	quest.36BA45620B2BED5B.quest_subtitle: "バッテリーの限界突破"
+	quest.36BA45620B2BED5B.title: "オーブのルーン"
+	quest.383F7F715C60252B.quest_desc: [
+		"ティアIIになると祭壇がさらに広がり、ルーンのスロットが増えます。速度と容量を組み合わせた、最初の本格的な構成を組めるようになります。"
+		""
+		"また、このMODの中盤へ進むために必要な祭壇レシピもここで解放されます。"
+	]
+	quest.383F7F715C60252B.quest_subtitle: "野心を乗せるさらなる空間"
+	quest.383F7F715C60252B.title: "ティアII: 第2の環"
+	quest.3CA324BE8531F253.quest_desc: [
+		"&6Weak Blood Shard&rはAthanorで精製する素材で、装置を稼働させれば作れるようになります。"
+		""
+		"Greater Spiritus Gemや、さらにその先の上位レシピの鍵となる素材です。"
+	]
+	quest.3CA324BE8531F253.quest_subtitle: "小さな欠片、大きな鍵"
+	quest.3CA324BE8531F253.title: "Weak Blood Shard"
+	quest.3E563EED3D77FC35.quest_desc: [
+		"深層の回廊を徘徊する&6Daemonium Animaris&rは、魂の属性を帯びた狩人であり、この魔界に棲む十種の魔物のひとつです。"
+		"1体討伐して討伐録に記録しましょう。希少な種ほど奥の部屋に潜んでいます。"
+	]
+	quest.3E563EED3D77FC35.quest_subtitle: "魔界に棲む十種のひとつ"
+	quest.3E563EED3D77FC35.title: "Daemonium Animaris"
+	quest.3EC65211B94462DA.quest_desc: [
+		"&6Animus Mote&rは魔界の戦利品としてのみ入手できるアイテムで、Spirit Accumulatorの鍛造に欠かせない必須素材です。"
+		""
+		"見つけたら1つ残らず大切に保管しておきましょう。（任意の確認）"
+	]
+	quest.3EC65211B94462DA.quest_subtitle: "紛失厳禁のレアドロップ"
+	quest.3EC65211B94462DA.title: "Animus Mote"
+	quest.3ECB062B99C4E4A5.quest_desc: [
+		"&6Teleposer&rは指定した2地点のブロックを入れ替えたり、プレイヤー自身をその間へ転移させたりすることができます。"
+		""
+		"スポナーや作物の移設、さらには自身の移動にも役立つ終盤向けの便利装置です。（任意）"
+	]
+	quest.3ECB062B99C4E4A5.quest_subtitle: "魔法のお引っ越し"
+	quest.3ECB062B99C4E4A5.title: "Teleposer"
+	quest.3F2FE793CE5052F0.quest_desc: [
+		"&6Routing Network（ルーティングネットワーク）&rはこのMODの物流システムです。ノード、コンジット、ルーターを使って、装置間でアイテムや液体、Spiritusを輸送します。"
+		""
+		"これを組むことで、祭壇やるつぼ、ジェムの管理を人の手から解放できます。"
+	]
+	quest.3F2FE793CE5052F0.quest_subtitle: "意思のあるパイプ網"
+	quest.3F2FE793CE5052F0.title: "ルーティングネットワーク"
+	quest.40C32A4F6DE4B782.quest_desc: [
+		"&6Athanor&rは第3の主要設備です。シャードやアキュムレーター、さらにはオーラに供給するための高度な試薬を錬成するるつぼとなっています。"
+		""
+		"EV、オーラ、素材のすべてを同時に必要とするため、稼働させる前にゲージをよく確認しておきましょう。"
+	]
+	quest.40C32A4F6DE4B782.quest_subtitle: "第3の作業台"
+	quest.40C32A4F6DE4B782.title: "Athanor"
+	quest.419DB4A2A5A5FC58.quest_desc: [
+		"&6Foreman（監督官）&rは深層区画を統べる存在であり、この魔界におけるボス戦となります。"
+		""
+		"討伐すれば、DemoniteやHellforged関連のクラフトに使う貴重なドロップ品が手に入ります。"
+	]
+	quest.419DB4A2A5A5FC58.quest_subtitle: "この場所の支配者"
+	quest.419DB4A2A5A5FC58.title: "監督官（The Foreman）"
+	quest.4393ADF3E4C8B0D4.quest_desc: [
+		"Spiritusには5つのアスペクト（&6Raw、Ruina、Invictus、Nihilum、Vindicta&r）が存在し、用途によって必要となる種類が異なります。"
+		""
+		"オーラ内では各アスペクトが別々に蓄積されており、チャンクを特定のアスペクトで満たすことで、アスペクト特化の工程が進められるようになります。（任意の解説）"
+	]
+	quest.4393ADF3E4C8B0D4.quest_subtitle: "お好みの性質を選ぼう"
+	quest.4393ADF3E4C8B0D4.title: "5つのアスペクト"
+	quest.4476319FD2019185.quest_desc: [
+		"深層の回廊を徘徊する&6Daemonium Voraxis&rは、尽きぬ飢えを抱く者であり、この魔界に棲む十種の魔物のひとつです。"
+		"1体討伐して討伐録に記録しましょう。希少な種ほど奥の部屋に潜んでいます。"
+	]
+	quest.4476319FD2019185.quest_subtitle: "魔界に棲む十種のひとつ"
+	quest.4476319FD2019185.title: "Daemonium Voraxis"
+	quest.44DC32A27B02CDB8.quest_desc: [
+		"&6Holding（保持）&rと&6Bound Treasures（束縛の宝物庫）&rのシジルを使えば、シジルそのものを追加の収納ポケットとして活用できます。"
+		""
+		"インベントリがすぐいっぱいになる長時間のダンジョン探索で非常に重宝します。（任意）"
+	]
+	quest.44DC32A27B02CDB8.quest_subtitle: "魔法のポケット"
+	quest.44DC32A27B02CDB8.title: "携帯ストレージ"
+	quest.459F6257FB16AC47.quest_desc: [
+		"最後の環を組み上げればAra Vitaeは完成です。あらゆる種類のルーンに最高位の座が与えられます。"
+		""
+		"たった1ブロックから始まった祭壇も、今や壮大な大聖堂となりました。"
+	]
+	quest.459F6257FB16AC47.quest_subtitle: "ルーンの大聖堂"
+	quest.459F6257FB16AC47.title: "ティアV: 最後の環"
+	quest.46122A9389875512.quest_desc: [
+		"&6儀式（Ritual）&rはMaster Ritual Stoneの周囲に儀式石を並べて構築する図形魔術で、自動農場から魔界への扉を開くものまで、大規模な効果を発揮します。"
+		""
+		"Ritual Designerで配置を設計し、Divinerを使えばその儀式に必要な構成を確認できます。"
+	]
+	quest.46122A9389875512.quest_subtitle: "大きな効果、大きな図形"
+	quest.46122A9389875512.title: "儀礼と儀式"
+	quest.4694863405CFB97B.quest_desc: [
+		"&6Mines（鉱山エリア）&rは魔界の深層区画です。鉱山用の鍵で開く扉や手強いDaemoniumが待ち受けますが、ここへ来る価値のある貴重な鉱石が眠っています。"
+		""
+		"Mine KeyはEndless Realmの戦利品からドロップします。"
+	]
+	quest.4694863405CFB97B.quest_subtitle: "希少な鉱石が眠る場所"
+	quest.4694863405CFB97B.title: "鉱山エリア（The Mines）"
+	quest.4840F41B536529E3.quest_desc: [
+		"&6Tipped Throwing Dagger&rは刃に塗油（Anointment）をまとわせた投擲ダガーで、一投するだけで標的にその効果を付与できます。"
+		""
+		"2本目を投げる隙を与えない素早い敵を弱体化させたいときにうってつけです。（任意）"
+	]
+	quest.4840F41B536529E3.quest_subtitle: "刃に塗り込め"
+	quest.4840F41B536529E3.title: "さらなる鋭利さ"
+	quest.499B8461225D3E74.quest_desc: [
+		"Tabula Vitaeでは&6塗油（Anointment）&rを調合できます。これは剣やツールに一時的なエンチャント効果を塗り込めるアイテムです。"
+		""
+		"ボス戦の前にはダメージ増加を、採掘に出かける前には幸運を塗るなどして活用しましょう。（任意）"
+	]
+	quest.499B8461225D3E74.quest_subtitle: "一時的な切れ味"
+	quest.499B8461225D3E74.title: "塗油（Anointments）"
+	quest.4AE0C2D2D8D145F6.quest_desc: [
+		"魔界は深層へ進むほど実りが大きくなります。奥の封印、より良いチェスト、Animus Mote、そしてボスが待っています。"
+		""
+		"高難度コンテンツに挑む方向けの任意ルートです。"
+	]
+	quest.4AE0C2D2D8D145F6.quest_subtitle: "鍵はクラフトではなく戦利品"
+	quest.4AE0C2D2D8D145F6.title: "深層の攻略"
+	quest.4EBC5B191A7B12D9.quest_desc: [
+		"祭壇を取り囲むルーンは、速度・容量・生贄・オーブなど種類ごとに祭壇の性質を変化させます。すべてのルーンはまず&6Blank Rune&rから作られます。"
+		""
+		"今のうちにまとめてクラフトしておきましょう。次の環から大量に必要になります。"
+	]
+	quest.4EBC5B191A7B12D9.quest_subtitle: "大聖堂にはまず煉瓦が必要"
+	quest.4EBC5B191A7B12D9.title: "Blank Rune"
+	quest.4EE580588CC10C4E.quest_desc: [
+		"&6Demonite（デモナイト）&rは魔界の深層から手に入るこの領域固有の金属で、砂利や破片、原石の形で入手できます。"
+		""
+		"エンドゲーム全体の基準となる重要な鉱石です。"
+	]
+	quest.4EE580588CC10C4E.quest_subtitle: "魔界固有の金属"
+	quest.4EE580588CC10C4E.title: "Demonite"
+	quest.4F77EDCEB49EB67F.quest_desc: [
+		"オーブのルーンと祭壇の速度は掛け合わされて効いてきます。最大まで整えた環であれば、Divinus級の激しい消費にも十分追いつけます。"
+		""
+		"じっくり最適化したい方向けの任意ステップです。"
+	]
+	quest.4F77EDCEB49EB67F.quest_subtitle: "複利効果・血の魔術版"
+	quest.4F77EDCEB49EB67F.title: "ルーンの徹底強化"
+	quest.538E28637FF76912.quest_desc: ["このクエストは &6AllTheModsスタッフ&r または &2コミュニティ寄与者&r によって AllTheMods MODパック内での使用を目的として作成されました。\\n\\nすべての &6AllTheMods&r パックは &eAll Rights Reserved&r（著作権留保）ライセンス下にあるため、&6AllTheModsチーム&r が公式に配布していない公開パックにおいて、明示的な許可なくこのクエストを使用することは禁止されています。\\n\\nこのクエストは意図的に非表示になっています。これが表示されている場合、編集モードになっています。"]
+	quest.538E28637FF76912.title: "AllRightsReserved"
+	quest.54AB11938676D4C7.quest_desc: [
+		"この作業台では、試薬を用いた処理で一般的な鉱石を倍加できます。鉄や金、銅などを投入すれば、2倍の成果が得られます。"
+		""
+		"1個あたりの処理はゆっくりですが、急がない拠点なら低コストで運用できます。（任意）"
+	]
+	quest.54AB11938676D4C7.quest_subtitle: "じっくり2倍精製"
+	quest.54AB11938676D4C7.title: "鉱石の錬金術"
+	quest.564AD8763F753C74.quest_desc: [
+		"Tabula Vitaeでは&6Alchemy Flask（錬金フラスコ）&rも調合できます。アニマのEVを使って、飲用・残留・投擲タイプの効果を作り出せます。"
+		""
+		"戦闘用のフラスコから探索に役立つ薬まで、幅広く作成可能です。"
+	]
+	quest.564AD8763F753C74.quest_subtitle: "飲める錬金術"
+	quest.564AD8763F753C74.title: "瓶詰めの効能"
+	quest.56983FF3D82AF789.quest_desc: [
+		"&6Imperfect Ritual Stone&rは単体で手軽な単発効果を発動できます。昼夜の切り替えや降雨など、ちょっとした小技が使えます。"
+		""
+		"コストが安く即座に発動できるため、儀式の仕組みを学ぶのにも向いています。（任意）"
+	]
+	quest.56983FF3D82AF789.quest_subtitle: "文字通り手軽な小技"
+	quest.56983FF3D82AF789.title: "不完全な儀式"
+	quest.56DDCB2865CEB9D3.quest_desc: [
+		"&6Spiritus Aura Gauge&rはインベントリに入れておくだけで、そのチャンクの5種類のオーラゲージを視界に表示してくれます。"
+		""
+		"スニークすると、Raw、Ruina、Invictus、Nihilum、Vindictaそれぞれの正確な数値（0〜100）を確認できます。"
+	]
+	quest.56DDCB2865CEB9D3.quest_subtitle: "アンテナ5本、ただし圏外"
+	quest.56DDCB2865CEB9D3.title: "オーラの読み取り"
+	quest.56F4E4845B8F12BB.quest_desc: [
+		"魂を紐づけたオーブを持って祭壇の近くで右クリックすると、自らの血を捧げて祭壇の器をEVで満たせます。祭壇から離れている場合は、後で使えるようにオーブが捧げ物を蓄えておいてくれます。"
+		""
+		"祭壇に溜めたEVを使って&6Tabula Rasa&rをクラフトできます。これはほぼすべてのシジルをはじめ、数多くのアイテムの基盤となる素材です。"
+	]
+	quest.56F4E4845B8F12BB.quest_subtitle: "血を力へ"
+	quest.56F4E4845B8F12BB.title: "白紙の石板（Tabula Rasa）"
+	quest.5785D68A5F1ED2D2.quest_desc: [
+		"&6Tau&rは魔界でしか育たない作物です。Weak Tau、Strong Tau、そしてTau Oilのいずれもこの領域の内部から得られます。"
+		""
+		"香の祭壇の庭園や中盤の錬金術で必要になるため、探索のついでにしっかり収穫しておきましょう。"
+	]
+	quest.5785D68A5F1ED2D2.quest_subtitle: "魔界の果実こそ至高"
+	quest.5785D68A5F1ED2D2.title: "Tauの収穫"
+	quest.58248AF507380501.quest_desc: [
+		"使わなくなった装備からエンチャントを剥がし取り、再利用できるように保管しておけます。"
+		""
+		"ダンジョンで手に入った戦利品を無駄なくリサイクルできる堅実な手段です。（任意）"
+	]
+	quest.58248AF507380501.quest_subtitle: "輝きをリサイクル"
+	quest.58248AF507380501.title: "エンチャントの回収"
+	quest.5A99B71DB0C6A42A.quest_desc: [
+		"封印には等級があります。Simple Keyで開くのは前室までで、さらに奥の扉を開くには&6Mine Key&rや、より上位の鍵が必要になります。"
+		""
+		"鍵はすべて魔界の戦利品として入手するもので、クラフトで作ることはできません。"
+	]
+	quest.5A99B71DB0C6A42A.quest_subtitle: "鍵はクラフトではなく戦利品"
+	quest.5A99B71DB0C6A42A.title: "深層の錠前"
+	quest.5AA17C1657E8E5DE.quest_desc: [
+		"Sentient装備は実際に身につけて使用している間だけ成長していきます。どんどん実戦で使い込みましょう。"
+		""
+		"長く身に着けて使い続けるほど、性能が磨かれていきます。（任意）"
+	]
+	quest.5AA17C1657E8E5DE.quest_subtitle: "革靴のように履き慣らせ"
+	quest.5AA17C1657E8E5DE.title: "使い込んで馴染ませる"
+	quest.5ACB4565C6B2466C.quest_desc: [
+		"Spiritus Crucibleに&lレッドストーン信号&rを与えると動作が反転し、中に入れた空のジェムを消費するのではなく、チャンクのオーラから&l充填&rできるようになります。"
+		""
+		"特定のアスペクトでチャンクを満たした状態でジェムをチャージさせれば、そのアスペクトを帯びたジェムへと変化します。"
+	]
+	quest.5ACB4565C6B2466C.quest_subtitle: "レッドストーンで蛇口を逆転"
+	quest.5ACB4565C6B2466C.title: "アスペクトを帯びたジェム"
+	quest.5BDD9D290D63ECE7.quest_desc: [
+		"深層の回廊を徘徊する&6Daemonium Rancoris&rは、怨嗟を宿す存在であり、この魔界に棲む十種の魔物のひとつです。"
+		"1体討伐して討伐録に記録しましょう。希少な種ほど奥の部屋に潜んでいます。"
+	]
+	quest.5BDD9D290D63ECE7.quest_subtitle: "魔界に棲む十種のひとつ"
+	quest.5BDD9D290D63ECE7.title: "Daemonium Rancoris"
+	quest.5C3EA8B4F5949406.quest_desc: [
+		"&6Hellfire Forge&rは第2の主要設備です。Sentient装備や上位のSpiritus Gemをはじめ、中盤の要素の半分はここから生み出されます。"
+		""
+		"稼働にはSpiritusとEVの両方を消費するため、大がかりなクラフトの前に両方とも十分確保しておきましょう。"
+	]
+	quest.5C3EA8B4F5949406.quest_subtitle: "バーベキューより熱い炉"
+	quest.5C3EA8B4F5949406.title: "Hellfire Forge"
+	quest.5C7581C81669C499.quest_desc: [
+		"&6Fast Miner（高速採掘）&rは採掘速度を高め、&6Green Grove（緑の木立）&rは作物の成長を促し、&6Magnetism（磁力）&rは周囲のドロップ品を引き寄せます。"
+		""
+		"定番の実用シジル一式です。（任意）"
+	]
+	quest.5C7581C81669C499.quest_subtitle: "急がば鉱石を掘れ"
+	quest.5C7581C81669C499.title: "作業支援のシジル"
+	quest.602884068EC40EDB.quest_desc: [
+		"&6Sentient&rのツールや剣は意思を持つ生きた装備です。Sentientの剣で敵を倒せば、ダガーで印をつけなくても直接Spiritusがドロップします。"
+		""
+		"注ぎ込むSpiritusの量に応じてランクアップしていきます。必須ではありませんが、作る価値は十分にあります。"
+	]
+	quest.602884068EC40EDB.quest_subtitle: "学び、育つ。糧を与えよ"
+	quest.602884068EC40EDB.title: "意思を宿す鋼"
+	quest.6101AB772B0317F1.quest_desc: [
+		"私たちの&6アニマ（Anima）&rは、シジルや儀式、オーブなどヴィタエマンシー全般に使うEVを蓄える目に見えない魂のネットワークです。これが枯渇すると、一部のアイテムは代わりにこちらの命（体力）からコストを吸い取ります。"
+		""
+		"EVを蓄えた祭壇にオーブをセットすると、通常の10倍の速度で祭壇の血（EV）をアニマへと移すことができます。"
+	]
+	quest.6101AB772B0317F1.quest_subtitle: "魂に備わるバッテリー"
+	quest.6101AB772B0317F1.title: "アニマを感じる"
+	quest.6171A7D347B9DFF4.quest_desc: [
+		"&6Ritual Diviner&rを使えば、儀式に必要な構造を視覚的に確認でき、実際に儀式石を並べる前に必要なコストも把握できます。"
+		""
+		"手探りで試すよりもずっと無駄がありません。（任意）"
+	]
+	quest.6171A7D347B9DFF4.quest_subtitle: "並べる前に下見を"
+	quest.6171A7D347B9DFF4.title: "占い師の眼"
+	quest.62341583003C250F.quest_desc: [
+		"深層の回廊を徘徊する&6Daemonium Doloris&rは、苦痛をもたらす者であり、この魔界に棲む十種の魔物のひとつです。"
+		"1体討伐して討伐録に記録しましょう。希少な種ほど奥の部屋に潜んでいます。"
+	]
+	quest.62341583003C250F.quest_subtitle: "魔界に棲む十種のひとつ"
+	quest.62341583003C250F.title: "Daemonium Doloris"
+	quest.62F71D88F1ED68B8.quest_desc: [
+		"魔界にはアスペクトや気質に応じた10種類のDaemoniumが棲息しています。Animaris、Cruoris、Dolorisをはじめ、それぞれ固有の戦利品をドロップします。"
+		""
+		"討伐図鑑のページで、それぞれの魔物が何を守っているかを確認できます。（任意のフィールドガイド）"
+	]
+	quest.62F71D88F1ED68B8.quest_subtitle: "10通りの厄介者"
+	quest.62F71D88F1ED68B8.title: "Daemoniumを知る"
+	quest.63BEB615CC08733D.quest_desc: [
+		"深層の回廊を徘徊する&6Daemonium Fervidis&rは、狂熱を帯びた存在であり、この魔界に棲む十種の魔物のひとつです。"
+		"1体討伐して討伐録に記録しましょう。希少な種ほど奥の部屋に潜んでいます。"
+	]
+	quest.63BEB615CC08733D.quest_subtitle: "魔界に棲む十種のひとつ"
+	quest.63BEB615CC08733D.title: "Daemonium Fervidis"
+	quest.65BD73DA55BCC624.quest_desc: [
+		"Neo Vitaeは「ヴィタエマンシー（Vitaemancy）」、すなわち自らの血を力へと精製する魔術を扱うMODです。このチャプターでは、最初の犠牲から魔界（Demon Realm）の攻略まで全行程を順を追って解説します。"
+		""
+		"メインルートを左から右へ進めていきましょう。脇道に分かれるブランチは任意クエストで、装備そのものよりも仕組みの理解を深めるための案内になっています。"
+	]
+	quest.65BD73DA55BCC624.quest_subtitle: "ほんの少しの血でいい"
+	quest.65BD73DA55BCC624.title: "Neo Vitaeへようこそ"
+	quest.6607F68E3F0B6243.quest_desc: [
+		"深層の回廊を徘徊する&6Daemonium Glaciaris&rは、氷結の追跡者であり、この魔界に棲む十種の魔物のひとつです。"
+		"1体討伐して討伐録に記録しましょう。希少な種ほど奥の部屋に潜んでいます。"
+	]
+	quest.6607F68E3F0B6243.quest_subtitle: "魔界に棲む十種のひとつ"
+	quest.6607F68E3F0B6243.title: "Daemonium Glaciaris"
+	quest.671F7551CBDF462F.quest_desc: [
+		"ティアIIIの儀式を使えば前室を飛び越え、このディメンションの真髄である自動生成領域&lEndless Realm（無限の領域）&rへ直接降り立つことができます。"
+		""
+		"奥へ進むほど部屋は過酷になり、より手強いスポナーと豪華な戦利品が待ち受けています。十分な装備を整えて挑みましょう。"
+	]
+	quest.671F7551CBDF462F.quest_subtitle: "通行料なし、いるのは悪魔だけ"
+	quest.671F7551CBDF462F.title: "地獄へのハイウェイ"
+	quest.678017C531F68528.quest_desc: [
+		"シジル（Sigil）は日々の作業を助ける魔術道具です。それぞれが固有の能力を持ち、アニマに蓄えられたEVを消費して動作します。"
+		""
+		"続くクエストでは系統ごとにシジルを紹介します。すべて任意ですが、どれも便利なものばかりです。"
+	]
+	quest.678017C531F68528.quest_subtitle: "1つのシジル、1つの役割"
+	quest.678017C531F68528.title: "腰帯いっぱいのシジル"
+	quest.6A866C75EE839078.quest_desc: [
+		"元素系のシジルは地形や環境を操ります。飛行の補助や溶岩の扱い、氷結の力などを使いこなせます。"
+		""
+		"いずれも錬金陣（Alchemy Array）でクラフトし、アニマのEVを消費して発動します。"
+	]
+	quest.6A866C75EE839078.quest_subtitle: "元素の道具箱"
+	quest.6A866C75EE839078.title: "風・溶岩・氷"
+	quest.702FC3E5D0D6C31F.quest_desc: [
+		"&6Divinus Orb&rは&l10,000,000 EV&rもの容量を持つ、ヴィタエマンシーにおける最大級の器です。"
+		""
+		"これを手にすれば、あらゆる儀式も余裕をもって発動できるようになります。"
+	]
+	quest.702FC3E5D0D6C31F.quest_subtitle: "頂点とは生き様そのもの"
+	quest.702FC3E5D0D6C31F.title: "究極の頂点"
+	quest.70D2718D54785867.quest_desc: [
+		"&6Spiritus Crucible&rはジェムや結晶を燃やし、設置されたチャンクの大気中に広がる&lオーラ（Aura）&rへとSpiritusを放出する装置です。"
+		""
+		"チャージ済みのジェムやSpiritus Essence、または結晶の欠片を投入して稼働させましょう。"
+	]
+	quest.70D2718D54785867.quest_subtitle: "空気に宿る残高"
+	quest.70D2718D54785867.title: "Spiritus Crucible"
+	quest.71E0D06EA65172CF.quest_desc: [
+		"祭壇では&6Throwing Dagger&rも作成できます。序盤の遠距離武器であると同時に、Spiritus収集の起点となる重要なアイテムです。"
+		""
+		"敵対モブにダガーを当てて傷の印をつけてから倒すと、&6Spiritus&rの粒子がドロップします。常に1スタックほど持ち歩いておくと安心です。"
+	]
+	quest.71E0D06EA65172CF.quest_subtitle: "まず刺して、後から回収"
+	quest.71E0D06EA65172CF.title: "投擲ダガー"
+	quest.73391A08D7615C77.quest_desc: [
+		"平坦な地面に&6Ara Vitae（生命の祭壇）&rを設置し、その上に&lダイヤモンド&rを置きましょう。祭壇自身に魔力源がない状態では、近くにいる者の血を吸い上げて&6Essentia Vitae（EV）&rへと精製します。"
+		""
+		"やがてダイヤモンドは&6Novicius Orb&rへと変成します。手に持って右クリックし、自らの魂に紐づけましょう。"
+	]
+	quest.73391A08D7615C77.quest_subtitle: "ほんの少しの血でいい"
+	quest.73391A08D7615C77.title: "最初の祭壇"
+	quest.759B0D6F8C0CC1EF.quest_desc: [
+		"最初の祭壇強化は、Ara Vitaeの周囲の石にルーンの環をはめ込むことです。ティアIでは8つのルーンスロットが開放されます。"
+		""
+		"速度のルーン（Speed Rune）はクラフト時間を短縮し、容量のルーン（Capacity Rune）は祭壇の最大EV量を増やします。正確な数値はプランナーサイトで確認できます。"
+	]
+	quest.759B0D6F8C0CC1EF.quest_subtitle: "祭壇が冠を戴く"
+	quest.759B0D6F8C0CC1EF.title: "ティアI: ルーンの環"
+	quest.770A5CCB2B571FD0.quest_desc: [
+		"オフハンドにオーブを持って敵を倒すと、倒した相手の&l最大体力1ポイントにつき10 EV&rがオーブ自身の内部タンクに吸収されます。"
+		""
+		"戦場でオーブを満たしたら、祭壇にセットすることで通常の10倍の速度でアニマへEVを預けられます。"
+	]
+	quest.770A5CCB2B571FD0.quest_subtitle: "討伐ごとに実入りがある"
+	quest.770A5CCB2B571FD0.title: "討伐からの収穫"
+	quest.7731623EA92027D9.quest_desc: [
+		"&6Dominus Orb&rは&l5,000,000 EV&rを蓄えられます。ここまで来れば、儀式の途中でアニマが底をつくことはめったになくなります。"
+		""
+		"残すところ、あと1ティアです。"
+	]
+	quest.7731623EA92027D9.quest_subtitle: "500万、そしてその先へ"
+	quest.7731623EA92027D9.title: "大魔導師のオーブ"
+	quest.7AFEB7A91DC8F413.quest_desc: [
+		"ティアIの祭壇で&6Discipulus Orb&rを精製すると、アニマの容量が一気に5,000から&l25,000 EV&rへと跳ね上がります。"
+		""
+		"より多くの血を捧げ、より高度なクラフトへ挑みましょう。どんどんEVを溜めていってください。"
+	]
+	quest.7AFEB7A91DC8F413.quest_subtitle: "先へ進む25,000の理由"
+	quest.7AFEB7A91DC8F413.title: "見習いのオーブ"
+	quest.7B293C32824033F9.quest_desc: [
+		"&6Crystallarium Maleficum&rは、オーラの供給を受けて元の結晶片からSpiritus Crystalを成長させる装置です。"
+		""
+		"5つのアスペクトすべての在庫を安定して供給し続ける、結晶栽培施設となります。"
+	]
+	quest.7B293C32824033F9.quest_subtitle: "実質的な結晶ファーム"
+	quest.7B293C32824033F9.title: "Crystallarium Maleficumの起動"
+	quest.7C7C061FC04B89FB.quest_desc: [
+		"Demoniteを精錬して&6Hellforged&rのパーツやインゴットを作りましょう。最高峰のツールやセルに使われる金属です。"
+		""
+		"このチャプターで求められる最後の素材となります。"
+	]
+	quest.7C7C061FC04B89FB.quest_subtitle: "最高級の素材"
+	quest.7C7C061FC04B89FB.title: "獄鍛の鋼（Hellforged）"
+	quest.7CF9A68167ADAD1A.quest_desc: [
+		"生贄によるEV生産量は、祭壇の速度のルーンや自身の生贄ボーナスに応じて増加します。"
+		""
+		"血の供給が遅ければ作業も滞ります。手前の自動化クエストを進めれば、その悩みも解消できるでしょう。（任意）"
+	]
+	quest.7CF9A68167ADAD1A.quest_subtitle: "速度も立派なステータス"
+	quest.7CF9A68167ADAD1A.title: "鈍い心臓では誰にも仕えられぬ"
+	quest.7FEB1850709B6C3B.quest_desc: [
+		"深層の回廊を徘徊する&6Daemonium Corrodis&rは、すべてを腐食させる者であり、この魔界に棲む十種の魔物のひとつです。"
+		"1体討伐して討伐録に記録しましょう。希少な種ほど奥の部屋に潜んでいます。"
+	]
+	quest.7FEB1850709B6C3B.quest_subtitle: "魔界に棲む十種のひとつ"
+	quest.7FEB1850709B6C3B.title: "Daemonium Corrodis"
+	task.0288CB407D31C889.title: "Endless Realmへ足を踏み入れる"
+	task.1FF3177703E8A956.title: "第3のルーンの環を完成させる"
+	task.29A4F7568EC9A669.title: "Greater Spiritus Gemを鍛造する"
+	task.2E79DA68A894ADA3.title: "第4のルーンの環を完成させる"
+	task.3888E025817A3078.title: "シジルの系統を確認する"
+	task.4583E01C36D6F8CE.title: "Blessed Sacrificeのバフを受ける"
+	task.5042D493A5C64E1F.title: "ヴィタエマンシーの奥義を極める"
+	task.5C46A937BDD648FB.title: "Animus Moteを入手する"
+	task.636C5D69E573AFD6.title: "オフハンドにオーブを持って敵を倒しEVを回収する"
+	task.69E3F53841566D45.title: "Daemoniumと相まみえる"
+	task.6D5BE02E9FAED45C.title: "AllRightsReserved"
+	task.725FB5D93493B696.title: "AthanorでSpirit Accumulatorを鍛造する"
+	task.73813DADA29F08D1.title: "第5の環を完成させる"
+	task.751D04253475CDEE.title: "Tabula Vitaeで塗油（Anointment）を調合する"
+	task.7C216145BA10CE53.title: "Sanguine Ward（鮮血の障壁）を1回展開する"
+	task.7DA13EB040BC1C19.title: "AllRightsReserved"
+}

@@ -1,0 +1,114 @@
+{
+	quest.068128395837AF4F.quest_subtitle: "蒸気版と同じ"
+	quest.08C870DC50CA49FC.quest_desc: [
+		"&#5C5C5C原油&rはそのままではあまり役に立ちませんが、蒸留機にかけることで非常に多くの用途に使える生成物を得られます。"
+		""
+		"これによって&#C4C241硫黄含有重油&r、&#CECC5F硫黄含有軽油&r、&#D9D782硫黄含有ナフサ&rを生産できます。"
+	]
+	quest.08C870DC50CA49FC.title: "&#5C5C5C原油の処理"
+	quest.0903F0D8642449B7.quest_desc: ["&6アナログ回路&rからステップアップし、2ビットを超える情報を処理できるようになりました。これにより、新たな機械への道が開かれます。"]
+	quest.0A9ADDE68342B987.quest_desc: [
+		"&#43DEC2ポリエチレン&rを作るには、以下の化学工程を順番にたどります。"
+		""
+		"&8原油&r -> &#D2CD2D硫黄含有軽油&r -> &#DBD658軽油&r -> &#E2DF78水蒸気分解軽油&r -> &#44D1DBエチレン&r -> &#43DEC2ポリエチレン&r"
+	]
+	quest.0C94D76B87E49FFD.title: "鉄の処理"
+	quest.103728F2BAD5AE84.title: "上級部品"
+	quest.1351D0594F1E6551.quest_desc: ["これらの&#55EDA4基本部品&rは、次なる技術的ブレークスルーへとつながります。"]
+	quest.1351D0594F1E6551.title: "回路の部品"
+	quest.162807D14C173CB4.quest_desc: ["&#5599ED遠心分離機&rによって、「十分に高速で回転させれば新しい物質が飛び出してくる」という私たちの仮説が実証されました。用途は多岐にわたりますが、主に&#F2AAE5クロム&rや&#AD3497モナザイト&rの処理で必要になります。"]
+	quest.162807D14C173CB4.quest_subtitle: "ぐるぐる回る、頭が回る…"
+	quest.1745124F83D033B9.title: "基本部品"
+	quest.18C0EF38430C3E67.quest_subtitle: "デジタル時代"
+	quest.1A84DF4478D55C41.quest_subtitle: "蒸気版と同じ"
+	quest.1B4CD5AC8F6C3307.quest_desc: ["&#4497DBオーバーライドモジュール&rを装着すると、レシピが稼働していない間でも機械の効率が維持されます。その代わり、機械は現在のレシピに固定され、常に電力を消費するようになります。"]
+	quest.1E0EF28175A7424F.quest_desc: ["すでに蒸気を生産しているのですから、それを使って発電しない手はありません。&#6363DBタービン&rを設置して&7蒸気&rを送り込むだけで、&#DBDB63電力&rを取り出せます。"]
+	quest.1E0EF28175A7424F.quest_subtitle: "蒸気 -> 電力"
+	quest.1F21B578FAF4CCAC.quest_subtitle: "蒸気版と同じ"
+	quest.1F3E18129B871C49.quest_subtitle: "蒸気版と同じ"
+	quest.22AD9DF2BCC04575.quest_subtitle: "エネルギーを生み出そう"
+	quest.22AD9DF2BCC04575.title: "発電"
+	quest.256C3DBA392B4236.quest_desc: ["マンガンとクロムの酸性溶液を電気分解すると、それぞれの粉が得られます。これらは今後のレシピで使用します。"]
+	quest.256C3DBA392B4236.quest_subtitle: "小さな粉9個 -> 粉1個"
+	quest.2EF0C033C540A7B1.title: "ルビーの処理"
+	quest.32D585D9F73CD9FD.quest_desc: ["&#EDDF55電動高炉&rを使うとさまざまな資源を精錬できるようになります。レシピによっては、構造内に&#B8ED55特定のコイル&rを組み込む必要があります。"]
+	quest.374C06B3999BB0D3.quest_desc: ["&#C2C78B鉄&r、&#EDB2EAクロム&r、&#BEC9A3ニッケル&r、&7マンガン&rを混合すると、&#ADF0EEステンレス鋼の粉&rができます。"]
+	quest.3A03852E282DAA4D.quest_desc: ["&#ED8055電解機&rは物質に強力なエネルギーを瞬間的に与えることで、より基礎的な資源へと分解することができます。"]
+	quest.3B9D9CB589DB2003.quest_desc: [
+		"&#71EBB4&nModern Industrialization&rの機械は他のModとは異なる仕組みで動作します。すべての機械には&#E5EB71効率倍率&rがあり、同じレシピを連続して生産し続けると上昇します。&#E5EB71効率&rが上がるほど機械の&#E5EB71処理速度&rが速くなりますが、レシピを変更すると&#E5EB71効率&rはリセットされます。"
+		""
+		"そのため、1台の機械に1つのレシピを割り当てて部品を常時生産させる運用がおすすめです。これがこのMod本来の遊び方です。アップグレードを使えばシステムをさらに強化できますが、それについては後ほど説明します。"
+		""
+		"{image:atm:textures/questpics/modernindustrialization/prod_line.png width:100 height:100 align:center}"
+		""
+		"{@pagebreak}"
+		"このModのすべての機械は電力としてFEを受け入れます。&c16 FE&rが&#E1EB591 EU&rに変換されます。"
+	]
+	quest.3B9D9CB589DB2003.quest_subtitle: "知っておくと役立つ知識"
+	quest.3CE72DAF431269CD.quest_desc: ["&#D6AC2F着磁機&rは、中に入れた素材を磁化することができます。"]
+	quest.3EB39C72800A741D.quest_desc: ["これらのクエストは &6AllTheModsスタッフ&r または &2コミュニティ寄与者&r によって AllTheMods モッドパック内での使用目的のために作成されました。\\n\\nすべての &6AllTheMods&r パックは &eAll Rights Reserved&r（著作権留保）ライセンス下のため、&6AllTheModsチーム&r により公式に配布されていない公開パッケージにおいて、明示的な許可なく本クエストを使用することは禁止されています。\\n\\nこのクエストは意図的に非表示になっています。表示されている場合は編集モードになっています。"]
+	quest.401A3FD6A3511870.quest_subtitle: "開けゴマ"
+	quest.401A3FD6A3511870.title: "論理ゲート"
+	quest.401B559649C54C5C.quest_desc: ["&#92CCF0水素&rと&#519BC9塩素&rを混合すると&#4FB373塩酸&rができます。これは&#F2A0E1クロムの粉&rの処理に使用します。"]
+	quest.408EBED932656006.quest_desc: ["&7シリコン&rにドーピングを行うことで、通常の&7シリコン&rを使うよりもはるかに高い収率を得られます。"]
+	quest.408EBED932656006.title: "ドープ済シリコン"
+	quest.413F338DB07BA88C.quest_subtitle: "蒸気版と同じ"
+	quest.4A5A143A79809BB6.quest_desc: [
+		"おお、ついにここまで来ましたね。電気時代へようこそ。ここからが冒険の本当の始まりです。"
+		""
+		"まず最初に必要なのはバッテリー合金です…電池を作るためにね。いや、実にショッキングな事実でしょう？"
+	]
+	quest.4A5A143A79809BB6.quest_subtitle: "バッテリー合金"
+	quest.4A5A143A79809BB6.title: "電気時代"
+	quest.4E7B1B16C7CDA84C.quest_subtitle: "蒸気版と同じ"
+	quest.532BCAB3FBF91B1D.quest_desc: [
+		"&#44DB9Cアップグレード&rを導入すると、機械が&#4467DBオーバークロック&r状態に移行できるようになり、最高処理速度をさらに引き上げることができます。"
+		""
+		"機械にはどのティアのアップグレードでも最大1スタックまで装着できます。&#CEDB44基本アップグレード&rは1個あたり最大電力容量を&#F7F448+2EU/t&r増加させます。"
+	]
+	quest.548274CC00E67EC4.quest_desc: ["電力の輸送はとても簡単で、&#F5B027発電機&rと&#3CC1FA機械&rの間をケーブルでつなぐだけです。LVケーブルは最大&#EEFA3C256 EU/t&rまで送電できます。"]
+	quest.548274CC00E67EC4.quest_subtitle: "ケーブルの上限"
+	quest.548274CC00E67EC4.title: "LVケーブル"
+	quest.54CE9493B63620C4.quest_desc: ["&#AC59EBディーゼル発電機&rはさまざまな液体燃料を電力に変換します。序盤で最も手に入れやすいのは&7クレオソート油&rと&8合成油&rでしょう。"]
+	quest.54CE9493B63620C4.quest_subtitle: "液体燃料 -> 電力"
+	quest.55BB4005BB4CA316.title: "モナザイトの処理"
+	quest.5A62260FB3850092.quest_desc: ["&e硫黄&r、&#6ACDE6酸素&r、&9水&rを混合すると&#D3D955硫酸&rができます。これは&7マンガンの粉&rの処理に使用します。"]
+	quest.5AA8D2A1F3618615.quest_subtitle: "電力の輸送"
+	quest.5B50AC47957F0CD7.quest_desc: ["&7石油掘削リグ&rは&#7A7A7Aシェールオイル&rや&#918686原油&rを採掘してくれます。"]
+	quest.5B50AC47957F0CD7.quest_subtitle: "（ワシの鳴き声）"
+	quest.5D404ED40C6C2690.quest_subtitle: "さらなる電力入力"
+	quest.604C003EE6B1CC6B.quest_subtitle: "蒸気版と同じ"
+	quest.6256612D46C88C0C.quest_desc: [
+		"&#723CFA変圧器&rは、ある電圧帯の電力を別の電圧帯へ変換します。"
+		""
+		"&#EBC471LV&r-&#DDE548MV&r&#723CFA変圧器&r：&#EBC471LV&r電力を&#DDE548MV&r電力に変換します。入力が5面、出力が1面あります。"
+		""
+		"&#DDE548MV&r-&#EBC471LV&r&#723CFA変圧器&r：&#DDE548MV&r電力を&#EBC471LV&r電力に変換します。入力が1面、出力が5面あります。"
+	]
+	quest.6256612D46C88C0C.quest_subtitle: "「自由はすべての知的生命体の権利だ」"
+	quest.6256612D46C88C0C.title: "LV-MV変圧器"
+	quest.6647A9652EFDDCDF.quest_desc: ["&#ADF0EEステンレス鋼高温インゴット&rを冷却するには、&#56E3DF真空凍結機&rに入れるだけで使用可能な&#ADF0EEステンレス鋼インゴット&rになります。"]
+	quest.66D4256F79D5B30B.quest_subtitle: "蒸気版と同じ"
+	quest.6A25ED4059E224D2.quest_desc: [
+		"&#ED5585蒸留機&rは、特定の液体を蒸留して用途に合ったより有用な生成物を得るために使います。"
+		""
+		"1種類の入力から複数の生成物が作られるレシピでは、欲しい出力を得るためにレシピをロックする必要があります。まずGUI内の鍵アイコンをクリックし、次に矢印をクリックして、目的のレシピの&7「+」&rアイコンをクリックしてください。"
+	]
+	quest.6A25ED4059E224D2.quest_subtitle: "レシピをロックしよう"
+	quest.6E7DF4AF86A036EC.title: "シェールオイルの処理"
+	quest.72FFD9E471242D68.quest_desc: ["ステンレス鋼の精錬には通常のかまど以上の高温が必要です。先ほど建造した電動高炉を使いましょう。"]
+	quest.744E620B7DEBB483.quest_desc: ["&#27CFF5真空凍結機&rは、&#E6AD1E高温インゴット&rを冷却したり、特定の液体を処理して既存のアイテムをより良い効率で生産したりするために使います。"]
+	quest.744E620B7DEBB483.quest_subtitle: "ビン・チリン（極冷）"
+	quest.76660075F254597E.quest_desc: ["&#F5B758上級アップグレード&rは、1個あたり最大消費電力を&#EDE02F16 EU/t&r増加させます。"]
+	quest.7E3B19796870C2B1.quest_desc: ["&#9955ED化学反応機&rは、今後もっとも活躍する機械の1つになります。さまざまな化学物質を作り出すために使用します。"]
+	quest.7EDBE88A2CFAB353.quest_desc: [
+		"&#562FD6組立機&rは多くの部品や機械を製造するために使います。クラフト作業を自動的に行うことができます。"
+		"また、これまで使ってきた一部レシピの&aはるかに低コストな&r代替レシピも利用できます。"
+	]
+	quest.7EDBE88A2CFAB353.quest_subtitle: "何台も必要になります"
+	quest.7FE5864E59D7B827.quest_desc: ["&#6784EB機械外装（Hull）&rは、機械に供給できる電力量を制御します。機械にアップグレードを装着していくにつれ、より多くの電力を受け入れるため上位ティアの&#6784EB外装&rが必要になります。また、&#6784EB外装&rのティアによって接続できるケーブルの種類も変わります。"]
+	quest.7FE5864E59D7B827.quest_subtitle: "機械の基本パーツ"
+	task.12433760FD40CB3A.title: "よく読んでください"
+	task.1489DD401D237541.title: "電力"
+	task.1FE598387B609AE5.title: "送電"
+}
